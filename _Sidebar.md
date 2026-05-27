@@ -3,7 +3,7 @@
 * [Enunciado](https://github.com/UBU-DAAS-O-G4-C/poolobject/wiki/PG_C01_Enunciado)
 * Resultados obtenidos por los estudiantes
     * [Respuesta a preguntas con evidencias cuantitativas](https://github.com/UBU-DAAS-O-G4-C/poolobject/wiki/PG_C01_Conclusiones)
-
+***
 ### PG_C02 Caracterización de aplicaciones de código con Formato ISO 9126
 * [Objetivos y requisitos](https://github.com/UBU-DAAS-O-G4-C/DAAS_QA_P_2024/wiki/PG_C02_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/UBU-DAAS-O-G4-C/DAAS_QA_P_2024/wiki/PG_C02_Enunciado)
