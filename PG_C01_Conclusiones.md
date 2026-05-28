@@ -10,7 +10,7 @@ Sí. El conjunto de pruebas presenta una calidad adecuada al haberse alcanzado u
 
 Según la teoría de medición, una métrica es una medida cuantitativa de un atributo de una entidad software y un indicador es una métrica o conjunto de métricas que permiten evaluar la calidad de un producto o proceso. En este caso, la cobertura de código se ha utilizado como métrica de producto para evaluar la efectividad de las pruebas.
 
-El resultado de cobertura del 100% indica que todos los métodos implementados en el patrón Pool Object han sido ejecutados durante las pruebas automatizadas. Esto permite caracterizar el producto software y evaluar su comportamiento de forma objetiva.
+El resultado de cobertura del 100% indica que todos los métodos implementados en el patrón Pool Object han sido ejecutados durante las pruebas automatizadas. Esto permite caracterizar el producto software y evaluar su comportamiento de forma objetiva.  [![codecov](https://codecov.io/gh/UBU-DAAS-O-G4-C/poolobject/graph/badge.svg?token=Q81TDKXX2Y)](https://codecov.io/gh/UBU-DAAS-O-G4-C/poolobject)
 
 <img width="1280" height="620" alt="image" src="https://github.com/user-attachments/assets/81a54d10-2495-4ddb-b2fd-602af99f4472" />
 
