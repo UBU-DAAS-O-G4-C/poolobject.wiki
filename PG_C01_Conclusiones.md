@@ -41,7 +41,7 @@ En mi caso, realicé un primer commit, `91fb0e8`, que modificó 2 archivos con 3
 | Workflows visibles | 10 | GitHub Actions |
 | Workflows correctos | 8 | GitHub Actions |
 | Workflows fallidos | 2 | GitHub Actions |
-| Duración del último workflow correcto | 33 s | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
+| Duración del último workflow correcto | 33 s | https://github.com//UBU-DAAS-O-G4-C/poolobject/actions/runs/26611557433 |
 
 Estos indicadores permiten caracterizar el esfuerzo del equipo y evaluar que la actividad no se limitó a escribir código, sino que incluyó integración, corrección de errores y verificación automática.
 
@@ -60,8 +60,8 @@ Desde el punto de vista del Tema 1, esta evidencia se relaciona con las métrica
 | Fallos de integración/test corregidos | 1 | Commit `3e547a3` |
 | Test que detecta el fallo | 1 | `releaseReusable no debe aceptar null - Guillermo` |
 | Commit inicial | `91fb0e8` | https://github.com/UBU-D-AS-O-G4-C/poolobject/commit/91fb0e8cebd462c82546be8380d74e9872206110 |
-| Commit correcto integrado | `3e547a3` | https://github.com/UBU-D-AS-O-G4-C/poolobject/commit/3e547a3f5721ad92c9a1563e738aeffc6dc7aade |
-| Estado tras la corrección | Success | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
+| Commit correcto integrado | `3e547a3` | https://github.com//UBU-DAAS-O-G4-C/poolobject/commit/3e547a3f5721ad92c9a1563e738aeffc6dc7aade |
+| Estado tras la corrección | Success | https://github.com//UBU-DAAS-O-G4-C/poolobject/actions/runs/26611557433 |
 
 Por tanto, el número de fallos confirmados en el código original es 1. Además, el proceso de integración continua permitió detectar que el primer commit no estaba correctamente integrado y validar posteriormente la corrección.
 
