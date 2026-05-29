@@ -5,7 +5,7 @@ Para demostrar de forma cuantitativa la naturaleza colaborativa de esta práctic
 A. Reparto de Contribuciones (Commits y Autores)
 El desarrollo de la batería de pruebas se ha gestionado de forma distribuida. Según el panel de Contributors de GitHub, el equipo ha mantenido una actividad equitativa:  
 
-**Número de participantes activos:** Se identifican 5 contribuidores en el historial del repositorio. Sin embargo, este valor no coincide con el número real de integrantes del equipo, ya que dos de las identidades corresponden a la misma persona, Campos Cordero, Zeldan Javier ([[zcc1001@alu.ubu.es](mailto:zcc1001@alu.ubu.es)](mailto:zcc1001@alu.ubu.es)), que aparece con distintos identificadores de usuario en GitHub. Por tanto, el número real de participantes del equipo que han realizado aportaciones durante la práctica es de **4 estudiantes**, todos ellos miembros del grupo de trabajo.
+**Número de participantes activos:** Se identifican 5 contribuidores en el historial del repositorio. Sin embargo, este valor no coincide con el número real de integrantes del equipo, ya que dos de las identidades corresponden a la misma persona, Zeldan Javier , que aparece con distintos identificadores de usuario en GitHub. Por tanto, el número real de participantes del equipo que han realizado aportaciones durante la práctica es de **4 estudiantes**, todos ellos miembros del grupo de trabajo.
 
 Este indicador muestra que todos los integrantes del grupo han participado en el desarrollo de la práctica mediante contribuciones al código, documentación o actividades de integración continua, evidenciando un trabajo colaborativo distribuido entre los cuatro miembros del equipo.
 
