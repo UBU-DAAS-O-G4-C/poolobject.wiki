@@ -86,15 +86,17 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 9     | 						  |
+
+Nombre medida 9 | Número de indicadores gráficos
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito | Evaluar la capacidad de la herramienta para representar visualmente la información obtenida durante el análisis de calidad software. |
+| Método de aplicación | Contar el número de indicadores gráficos diferentes proporcionados por la herramienta (gráficas, dashboards, diagramas, tendencias, etc.). |
+| Medición fórmula | NumGraf = Número de indicadores gráficos disponibles |
+| Interpretación | 0 <= NumGraf. Cuanto mayor sea NumGraf, mayor facilidad para interpretar visualmente los resultados obtenidos. |
+| Tipo escala | Absoluta |
+| Tipo medida | Count |
+| Fuente de medición | Documentación oficial del proveedor y análisis de la interfaz de usuario. |
+
 
 | Nombre medida 10     | 						  |
 |----------------------|--------------------------|
