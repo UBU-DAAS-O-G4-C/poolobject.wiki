@@ -5,9 +5,14 @@ Para demostrar de forma cuantitativa la naturaleza colaborativa de esta práctic
 A. Reparto de Contribuciones (Commits y Autores)
 El desarrollo de la batería de pruebas se ha gestionado de forma distribuida. Según el panel de Contributors de GitHub, el equipo ha mantenido una actividad equitativa:  
 
-Número de participantes activos: 5 usuarios registrados con sus credenciales de la UBU han realizado aportaciones al código.  
+**Número de participantes activos:** Se identifican 5 contribuidores en el historial del repositorio. Sin embargo, este valor no coincide con el número real de integrantes del equipo, ya que dos de las identidades corresponden a la misma persona, Campos Cordero, Zeldan Javier ([[zcc1001@alu.ubu.es](mailto:zcc1001@alu.ubu.es)](mailto:zcc1001@alu.ubu.es)), que aparece con distintos identificadores de usuario en GitHub. Por tanto, el número real de participantes del equipo que han realizado aportaciones durante la práctica es de **4 estudiantes**, todos ellos miembros del grupo de trabajo.
 
-Frecuencia de commits: Se han realizado un total de 12 commits, donde cada integrante ha subido al menos un caso de prueba individualizado.  
+Este indicador muestra que todos los integrantes del grupo han participado en el desarrollo de la práctica mediante contribuciones al código, documentación o actividades de integración continua, evidenciando un trabajo colaborativo distribuido entre los cuatro miembros del equipo.
+
+<img width="1592" height="365" alt="image" src="https://github.com/user-attachments/assets/ac3d205b-2261-496b-84a1-592d28e2f0ee" />
+
+
+Frecuencia de commits: Se han realizado un total de 13 commits, donde cada integrante ha subido al menos un caso de prueba individualizado.  
 
 Trazabilidad: Todos los mensajes de commit guardan una relación directa (1:1) con la anotación @DisplayName de los métodos JUnit, garantizando la autoría de cada test.  
 
@@ -30,10 +35,6 @@ Sincronización de tareas: Reparto de los métodos de la clase ReusablePoolTest 
 Resolución de incidencias: Comunicación en tiempo real para solucionar errores en el flujo de GitHub Actions y configuración de los tokens de Codecov.
 
 Gestión de versiones: Aviso inmediato tras cada push para que el resto del equipo realizara el pull correspondiente, manteniendo la integridad del código.
-
-## ¿Tiene calidad el conjunto de pruebas disponibles?
-
-evidencias:[https://app.codecov.io/gh/UBU-DAAS-O-G4-C/poolobject](https://app.codecov.io/gh/UBU-DAAS-O-G4-C/poolobject)
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles? Contestada por Ricardo
 
