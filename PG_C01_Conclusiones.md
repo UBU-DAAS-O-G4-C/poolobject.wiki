@@ -1,6 +1,35 @@
 ## ¿Se ha realizado trabajo en equipo?
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+Para demostrar de forma cuantitativa la naturaleza colaborativa de esta práctica, se presentan los siguientes indicadores extraídos de la actividad en el repositorio y las herramientas de integración continua:
+
+A. Reparto de Contribuciones (Commits y Autores)
+El desarrollo de la batería de pruebas se ha gestionado de forma distribuida. Según el panel de Contributors de GitHub, el equipo ha mantenido una actividad equitativa:  
+
+Número de participantes activos: 5 usuarios registrados con sus credenciales de la UBU han realizado aportaciones al código.  
+
+Frecuencia de commits: Se han realizado un total de 12 commits, donde cada integrante ha subido al menos un caso de prueba individualizado.  
+
+Trazabilidad: Todos los mensajes de commit guardan una relación directa (1:1) con la anotación @DisplayName de los métodos JUnit, garantizando la autoría de cada test.  
+
+B. Proceso de Integración Incremental
+El avance hacia el objetivo del 100% de cobertura no ha sido lineal, sino fruto de integraciones sucesivas de cada miembro:  
+
+Progreso por integrante: Cada "Push" realizado al repositorio ha activado un flujo de trabajo en GitHub Actions, validando la compatibilidad de las pruebas de cada socio con el código existente.  
+
+Impacto en la Cobertura (Codecov): Se puede observar en el historial de Codecov cómo el porcentaje de cobertura aumentó progresivamente (ej. del [X]% al [Y]%) tras la integración de los tests de cada participante.  
+
+<img width="1100" height="827" alt="Captura de pantalla 2026-05-29 114033" src="https://github.com/user-attachments/assets/b629fbd9-1127-4102-8b57-9b905b336992" />
+<img width="1377" height="725" alt="Captura de pantalla 2026-05-29 114238" src="https://github.com/user-attachments/assets/be2c8ad9-d289-4e9b-8cb2-f177dee4abe1" />
+
+
+C. Coordinación y Comunicación
+La dinámica grupal se ha apoyado en canales de comunicación externa (Telegram) para la gestión inmediata del flujo de trabajo, lo cual ha sido fundamental para:
+
+Sincronización de tareas: Reparto de los métodos de la clase ReusablePoolTest para evitar solapamientos y conflictos en el repositorio.
+
+Resolución de incidencias: Comunicación en tiempo real para solucionar errores en el flujo de GitHub Actions y configuración de los tokens de Codecov.
+
+Gestión de versiones: Aviso inmediato tras cada push para que el resto del equipo realizara el pull correspondiente, manteniendo la integridad del código.
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
