@@ -1,7 +1,7 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
+| Lenguajes de programación                            | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)          |          |              | [33](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
+| Herramienta accesible desde la nube                  | [1](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) |          |              | [1](https://www.sonarsource.com/products/sonarqube/downloads/)                                     |
 | Nombre medida3	         |        | 	     |		        |	        | 
 | Nombre medida4	         |        | 	     |		        |	        | 
 | Nombre medida5	         |        | 	     |		        |	        | 
