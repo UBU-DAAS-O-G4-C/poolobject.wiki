@@ -22,7 +22,8 @@ Además, la integración continua ejecutó automáticamente las pruebas tras cad
 Por tanto, la métrica obtenida (100% de cobertura) y el indicador derivado de ella permiten concluir que el conjunto de pruebas disponible posee una calidad adecuada para los objetivos planteados en la práctica.
 
 
-## ¿Cuál es el esfuerzo invertido en realizar la actividad? Contestada por Guillermo
+## ¿Cuál es el esfuerzo invertido en realizar la actividad?
+
 El esfuerzo invertido puede medirse como una entidad de proceso. Según el Tema 1, una métrica permite asignar valores cuantitativos a atributos de una entidad, y en este caso los atributos medidos son el número de commits, autores, archivos modificados, ejecuciones de integración continua y duración de los workflows.
 
 El repositorio tiene 77 commits en total. De ellos, 21 están relacionados con pruebas según los mensajes de commit. Además, el fichero `ReusablePoolTest.java` ha sido modificado en 10 commits a lo largo del historial, 9 de ellos desde el 25/05/2026. También se identifican 16 identidades de autor en todo el repositorio y 5 identidades recientes relacionadas con la práctica: `RSS1013`, `zcc1001`, `zeldan campos`, `Miguel Ángel Jódar` y `Guillermo Fernández Golpe`.
@@ -44,7 +45,7 @@ En mi caso, realicé un primer commit, `91fb0e8`, que modificó 2 archivos con 3
 
 Estos indicadores permiten caracterizar el esfuerzo del equipo y evaluar que la actividad no se limitó a escribir código, sino que incluyó integración, corrección de errores y verificación automática.
 
-## ¿Cuál es el número de fallos encontrados en el código original? Contestada por Guillermo
+## ¿Cuál es el número de fallos encontrados en el código original?
 
 Se ha identificado al menos 1 fallo de producto en el código original. El fallo detectado fue que el método `releaseReusable` permitía liberar una referencia `null`. Esto era incorrecto porque el pool podía almacenar un valor inválido y, posteriormente, una llamada a `acquireReusable()` podía devolver `null`, rompiendo el comportamiento esperado del patrón Object Pool.
 
@@ -64,7 +65,7 @@ Desde el punto de vista del Tema 1, esta evidencia se relaciona con las métrica
 
 Por tanto, el número de fallos confirmados en el código original es 1. Además, el proceso de integración continua permitió detectar que el primer commit no estaba correctamente integrado y validar posteriormente la corrección.
 
-## ¿El proceso de integración continua realizado ha sido de calidad? Contestada por Guillermo
+## ¿El proceso de integración continua realizado ha sido de calidad?
 
 Sí, el proceso de integración continua puede considerarse de calidad porque automatiza la compilación, ejecución de pruebas y publicación de cobertura. Desde el punto de vista del Tema 1, la integración continua es una entidad de proceso y puede evaluarse mediante métricas de control, como el número de ejecuciones, su estado, su duración y la evolución de los resultados.
 
