@@ -1,4 +1,4 @@
-## ¿Se ha realizado trabajo en equipo?
+## ¿Se ha realizado trabajo en equipo? Contestada por Miguel Jódar
 
 Para demostrar de forma cuantitativa la naturaleza colaborativa de esta práctica, se presentan los siguientes indicadores extraídos de la actividad en el repositorio y las herramientas de integración continua:
 
@@ -16,7 +16,7 @@ El avance hacia el objetivo del 100% de cobertura no ha sido lineal, sino fruto 
 
 Progreso por integrante: Cada "Push" realizado al repositorio ha activado un flujo de trabajo en GitHub Actions, validando la compatibilidad de las pruebas de cada socio con el código existente.  
 
-Impacto en la Cobertura (Codecov): Se puede observar en el historial de Codecov cómo el porcentaje de cobertura aumentó progresivamente (ej. del [X]% al [Y]%) tras la integración de los tests de cada participante.  
+Impacto en la Cobertura (Codecov): Se puede observar en el historial de Codecov cómo el porcentaje de cobertura aumentó progresivamente (ej. del 0% al 100%) tras la integración de los tests de cada participante.  
 
 <img width="1100" height="827" alt="Captura de pantalla 2026-05-29 114033" src="https://github.com/user-attachments/assets/b629fbd9-1127-4102-8b57-9b905b336992" />
 <img width="1377" height="725" alt="Captura de pantalla 2026-05-29 114238" src="https://github.com/user-attachments/assets/be2c8ad9-d289-4e9b-8cb2-f177dee4abe1" />
