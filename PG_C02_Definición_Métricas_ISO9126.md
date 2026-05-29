@@ -75,3 +75,43 @@
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
+
+| Nombre medida 8     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 9     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 10     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 11     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
