@@ -59,7 +59,7 @@ Desde el punto de vista del Tema 1, esta evidencia se relaciona con las métrica
 | Fallos de producto corregidos | 1 | Commit `91fb0e8` |
 | Fallos de integración/test corregidos | 1 | Commit `3e547a3` |
 | Test que detecta el fallo | 1 | `releaseReusable no debe aceptar null - Guillermo` |
-| Commit inicial | `91fb0e8` | https://github.com/UBU-D-AS-O-G4-C/poolobject/commit/91fb0e8cebd462c82546be8380d74e9872206110 |
+| Commit inicial | `91fb0e8` | https://github.com//UBU-DAAS-O-G4-C/poolobject/commit/91fb0e8cebd462c82546be8380d74e9872206110 |
 | Commit correcto integrado | `3e547a3` | https://github.com//UBU-DAAS-O-G4-C/poolobject/commit/3e547a3f5721ad92c9a1563e738aeffc6dc7aade |
 | Estado tras la corrección | Success | https://github.com//UBU-DAAS-O-G4-C/poolobject/actions/runs/26611557433 |
 
