@@ -84,7 +84,7 @@ La calidad del proceso se observa especialmente en la secuencia de commits: el c
 | Workflows visibles | 10 | GitHub Actions |
 | Workflows correctos | 8 | GitHub Actions |
 | Workflows fallidos | 2 | GitHub Actions |
-| Último estado | Success | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
+| Último estado | Success | https://github.com//UBU-DAAS-O-G4-C/poolobject/actions/runs/26611557433 |
 | Checks superados | 1/1 | GitHub Actions |
 | Steps superados | 9/9 | Job `build` |
 | Duración último workflow | 33 s | GitHub Actions |
