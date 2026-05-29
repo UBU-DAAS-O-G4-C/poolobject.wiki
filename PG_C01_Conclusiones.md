@@ -33,7 +33,7 @@ Gestión de versiones: Aviso inmediato tras cada push para que el resto del equi
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+evidencias:[https://app.codecov.io/gh/UBU-DAAS-O-G4-C/poolobject](https://app.codecov.io/gh/UBU-DAAS-O-G4-C/poolobject)
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles? Contestada por Ricardo
 
