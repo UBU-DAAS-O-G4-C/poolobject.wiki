@@ -4,6 +4,8 @@ Se tiene que justificar con evidencias cuantitativas con referencias al  reposit
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
+Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+
 ## ¿Tiene calidad el conjunto de pruebas disponibles? Contestada por Ricardo
 
 Sí. El conjunto de pruebas presenta una calidad adecuada al haberse alcanzado una cobertura del 100% (21 de 21 líneas cubiertas), medida obtenida mediante Codecov y validada automáticamente por GitHub Actions.
@@ -20,14 +22,70 @@ Además, la integración continua ejecutó automáticamente las pruebas tras cad
 Por tanto, la métrica obtenida (100% de cobertura) y el indicador derivado de ella permiten concluir que el conjunto de pruebas disponible posee una calidad adecuada para los objetivos planteados en la práctica.
 
 
-## ¿Cuál es el esfuerzo invertido en realizar la actividad? 
+## ¿Cuál es el esfuerzo invertido en realizar la actividad? Contestada por Guillermo
+El esfuerzo invertido puede medirse como una entidad de proceso. Según el Tema 1, una métrica permite asignar valores cuantitativos a atributos de una entidad, y en este caso los atributos medidos son el número de commits, autores, archivos modificados, ejecuciones de integración continua y duración de los workflows.
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+El repositorio tiene 77 commits en total. De ellos, 21 están relacionados con pruebas según los mensajes de commit. Además, el fichero `ReusablePoolTest.java` ha sido modificado en 10 commits a lo largo del historial, 9 de ellos desde el 25/05/2026. También se identifican 16 identidades de autor en todo el repositorio y 5 identidades recientes relacionadas con la práctica: `RSS1013`, `zcc1001`, `zeldan campos`, `Miguel Ángel Jódar` y `Guillermo Fernández Golpe`.
 
-## ¿Cuál es el número de fallos encontrados en el código original?
+En mi caso, realicé un primer commit, `91fb0e8`, que modificó 2 archivos con 35 inserciones y 2 eliminaciones. Posteriormente realicé el commit correctivo `3e547a3`, que modificó 1 archivo con 2 inserciones y dejó la integración continua en estado correcto. También se han observado 10 ejecuciones de GitHub Actions, de las cuales 8 terminaron correctamente y 2 fallaron.
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+| Indicador | Valor | Evidencia |
+|---|---:|---|
+| Total de commits | 77 | `git rev-list --count HEAD` |
+| Commits relacionados con pruebas | 21 | `git log --grep='test\|JUnit\|releaseReusable'` |
+| Commits sobre `ReusablePoolTest.java` | 10 | Historial de Git |
+| Commits recientes sobre `ReusablePoolTest.java` | 9 | Desde 25/05/2026 |
+| Identidades de autor totales | 16 | `git shortlog -sne` |
+| Identidades recientes | 5 | Historial reciente |
+| Workflows visibles | 10 | GitHub Actions |
+| Workflows correctos | 8 | GitHub Actions |
+| Workflows fallidos | 2 | GitHub Actions |
+| Duración del último workflow correcto | 33 s | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
 
-## ¿El proceso de integración continua realizado ha sido de calidad? 
+Estos indicadores permiten caracterizar el esfuerzo del equipo y evaluar que la actividad no se limitó a escribir código, sino que incluyó integración, corrección de errores y verificación automática.
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+## ¿Cuál es el número de fallos encontrados en el código original? Contestada por Guillermo
+
+Se ha identificado al menos 1 fallo de producto en el código original. El fallo detectado fue que el método `releaseReusable` permitía liberar una referencia `null`. Esto era incorrecto porque el pool podía almacenar un valor inválido y, posteriormente, una llamada a `acquireReusable()` podía devolver `null`, rompiendo el comportamiento esperado del patrón Object Pool.
+
+El fallo fue detectado mediante el test `releaseReusable no debe aceptar null - Guillermo`. La corrección consistió en añadir una comprobación al principio del método `releaseReusable`: si el parámetro recibido es `null`, se lanza una excepción `IllegalArgumentException`.
+
+Desde el punto de vista del Tema 1, esta evidencia se relaciona con las métricas de producto vinculadas a defectos y con el objetivo de mejora del proceso de medición. La información cuantitativa permite identificar defectos y oportunidades para mejorar la calidad del producto.
+
+| Indicador | Valor | Evidencia |
+|---|---:|---|
+| Fallos de producto encontrados | 1 | `releaseReusable(null)` |
+| Fallos de producto corregidos | 1 | Commit `91fb0e8` |
+| Fallos de integración/test corregidos | 1 | Commit `3e547a3` |
+| Test que detecta el fallo | 1 | `releaseReusable no debe aceptar null - Guillermo` |
+| Commit inicial | `91fb0e8` | https://github.com/UBU-D-AS-O-G4-C/poolobject/commit/91fb0e8cebd462c82546be8380d74e9872206110 |
+| Commit correcto integrado | `3e547a3` | https://github.com/UBU-D-AS-O-G4-C/poolobject/commit/3e547a3f5721ad92c9a1563e738aeffc6dc7aade |
+| Estado tras la corrección | Success | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
+
+Por tanto, el número de fallos confirmados en el código original es 1. Además, el proceso de integración continua permitió detectar que el primer commit no estaba correctamente integrado y validar posteriormente la corrección.
+
+## ¿El proceso de integración continua realizado ha sido de calidad? Contestada por Guillermo
+
+Sí, el proceso de integración continua puede considerarse de calidad porque automatiza la compilación, ejecución de pruebas y publicación de cobertura. Desde el punto de vista del Tema 1, la integración continua es una entidad de proceso y puede evaluarse mediante métricas de control, como el número de ejecuciones, su estado, su duración y la evolución de los resultados.
+
+El workflow utilizado es `Java CI with Maven`, definido en `.github/workflows/Java17CImaven.yml`. Se ejecuta en eventos `push` y `pull_request` sobre la rama `master`. Utiliza Temurin JDK 17 y ejecuta el comando `mvn -B package --file pom.xml`. Además, integra Codecov mediante `codecov/codecov-action@v4`, lo que permite medir la cobertura de las pruebas.
+
+La calidad del proceso se observa especialmente en la secuencia de commits: el commit `91fb0e8` falló en GitHub Actions y el sistema detectó automáticamente el problema. Después, el commit `3e547a3` corrigió el fallo y el workflow terminó correctamente. Esto demuestra que la integración continua sirvió como mecanismo de control y retroalimentación rápida.
+
+| Indicador | Valor | Evidencia |
+|---|---:|---|
+| Workflow usado | Java CI with Maven | `.github/workflows/Java17CImaven.yml` |
+| Eventos configurados | `push` y `pull_request` | Workflow |
+| Rama evaluada | `master` | Workflow |
+| Versión Java | Temurin JDK 17 | Workflow |
+| Comando Maven | `mvn -B package --file pom.xml` | Workflow |
+| Codecov integrado | Sí | README + workflow |
+| Workflows visibles | 10 | GitHub Actions |
+| Workflows correctos | 8 | GitHub Actions |
+| Workflows fallidos | 2 | GitHub Actions |
+| Último estado | Success | https://github.com/UBU-D-AS-O-G4-C/poolobject/actions/runs/26611557433 |
+| Checks superados | 1/1 | GitHub Actions |
+| Steps superados | 9/9 | Job `build` |
+| Duración último workflow | 33 s | GitHub Actions |
+
+Por tanto, el proceso de integración continua ha sido de calidad porque ha permitido controlar automáticamente cada cambio, detectar fallos, comprobar las pruebas y validar que el producto mantiene cobertura y comportamiento correcto tras las modificaciones.
