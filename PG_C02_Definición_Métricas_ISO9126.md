@@ -26,7 +26,7 @@
 | -------------------- | -------------------------------------------------------------------------- |
 | Propósito            | Conocer el número de formatos a los que se pueden exportar los resultados. |
 | Método de aplicación | Determinar el número de formatos a los que exporta la herramienta          |
-| Medición fórmula     | NumFor = Numero de Formatos For = Formatos                                 |
+| Medición fórmula     | NumFor = Numero de Formatos de exportación soportados For = Formatos       |
 | Interpretación       | 0 <= NumFor (Cuanto más Alto NumFor Mejor)                                 |
 | Tipo escala          | Absoluta                                                                   |
 | Tipo medida          | Count                                                                      |
@@ -35,10 +35,10 @@
 
 | Nombre medida 4      | Número de métricas de código que calcula                                     |
 | -------------------- | ---------------------------------------------------------------------------- |
-| Propósito            | Medir cuantas métricas de calidad de código son evaluadas por la herramienta |
+| Propósito            | Medir cuántas métricas de calidad de código son evaluadas por la herramienta |
 | Método de aplicación | Contar el número de métricas evaluadas por la herramienta.                   |
 | Medición fórmula     | X = A , A = Número total de métricas de código evaluadas.                    |
-| Interpretación       | 0 <= X Cuanto mas grande mejor.                                              |
+| Interpretación       | 0 <= X. Cuanto mayor sea X, mayor capacidad de análisis del código.          |
 | Tipo escala          | Absoluta                                                                     |
 | Tipo medida          | Count                                                                        |
 | Fuente de medición   | Documentación del proveedor                                                  |
