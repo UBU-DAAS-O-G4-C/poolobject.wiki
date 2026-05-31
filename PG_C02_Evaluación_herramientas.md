@@ -1,4 +1,4 @@
-|                            | Codacy | Codebeat | Code Climate | SonarQube |
+|                            | Codacy | Codebeat | Code Climate → Qlty | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación                            | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)          |[32](https://codescene.io/docs/usage/language-support.html)        |   [40](https://github.com/qltysh/qlty#-available-linters)           | [33](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
 | Herramienta accesible desde la nube                  | [1](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) |  [1](https://codescene.io/docs/getting-started/index.html)        |  [1](http://qlty.sh/)            | [1](https://www.sonarsource.com/products/sonarqube/downloads/)                                     |
