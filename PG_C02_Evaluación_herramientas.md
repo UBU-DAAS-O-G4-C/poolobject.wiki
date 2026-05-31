@@ -2,13 +2,13 @@
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación                            | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)          |[32](https://codescene.io/docs/usage/language-support.html)        |   [40](https://github.com/qltysh/qlty#-available-linters)           | [33](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
 | Herramienta accesible desde la nube                  | [1](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) |  [1](https://codescene.io/docs/getting-started/index.html)        |  [1](http://qlty.sh/)            | [1](https://www.sonarsource.com/products/sonarqube/downloads/)                                     |
-| Exportación de resultados	         |    [1](https://docs.codacy.com/codacy-api/examples/obtaining-code-quality-metrics-for-files/)    | 	     |		        |	        | 
-| Número de métricas de código que calcula	         |        | 	     |		        |	        | 
-| Nombre medida5	         |   [5](https://docs.codacy.com/codacy-api/examples/obtaining-code-quality-metrics-for-files/)     | 	     |		        |	        | 
+| Exportación de resultados	         |    [1](https://docs.codacy.com/codacy-api/examples/obtaining-code-quality-metrics-for-files/)    | 	     |		        |	[1](https://docs.sonarsource.com/sonarqube-cloud/getting-started-with-enterprise/viewing-enterprise-reports)        | 
+| Número de métricas de código que calcula	         |  [5](https://docs.codacy.com/codacy-api/examples/obtaining-code-quality-metrics-for-files/)       | 	     |		        |[10](https://docs.sonarsource.com/sonarqube-cloud/getting-started-with-enterprise/viewing-enterprise-reports/project-security-reports)	        | 
+| Nombre medida5	         |       | 	     |		        |	        | 
 | Nombre medida6	         |        | 	     |		        |	        | 
 | Nombre medida7	         |        | 	     |		        |	        | 
 | Nombre medida8	         |        | 	     |		        |	        | 
-| Número de indicadores gráficos	         |    [4](https://docs.codacy.com/repositories/repository-dashboard/)    | 	     |		        |	        | 
+| Número de indicadores gráficos	         |    [4](https://docs.codacy.com/repositories/repository-dashboard/)    | 	     |		        | [5](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/dashboards/viewing-and-managing-dashboards)	        | 
 | Nombre medida10	         |        | 	     |		        |	        | 
 | Nombre medida11	         |        | 	     |		        |	        | 
 
