@@ -8,7 +8,7 @@
 | Nombre medida6	         |        | 	     |		        |	        | 
 | Nombre medida7	         |        | 	     |		        |	        | 
 | Nombre medida8	         |        | 	     |		        |	        | 
-| Número de indicadores gráficos	         |    [4](https://docs.codacy.com/repositories/repository-dashboard/)    | 	     |		        | [5](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/dashboards/viewing-and-managing-dashboards)	        | 
+| Número de indicadores gráficos	         |    [4](https://docs.codacy.com/repositories/repository-dashboard/)    | 	     |		[5](https://docs.qlty.sh/coverage/metrics)        | [5](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/dashboards/viewing-and-managing-dashboards)	        | 
 | Nombre medida10	         |        | 	     |		        |	        | 
 | Nombre medida11	         |        | 	     |		        |	        | 
 
