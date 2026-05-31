@@ -33,7 +33,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
+| Ricardo Sevilla Soba/Grupo4   | Shopizer - sm-core. Shopizer es una plataforma de comercio electrónico de código abierto, que está desarrollada en Java y basada en el framework Spring. En este trabajo he analizado el módulo sm-core, encargado de implementar la lógica de negocio central del sistema, incluyendo la gestión de productos, catálogos, pedidos y servicios internos que soportan las operaciones principales de la aplicación.                                      |   21209           |
 | Alumno4/Grupo4   | Componente 42                                        |              |
 | Alumno4/Grupo4   | Componente 43                                        |              |
 | Alumno4/Grupo4   | Componente 44                                        |              |
