@@ -1,7 +1,7 @@
 ## Conclusiones SonarQube
 
 
-## Conclusiones Codebeat
+## Conclusiones Codebeat  → Codescene
 
 
 
@@ -9,7 +9,7 @@
 
 
 
-## Conclusiones Code Climate
+## Conclusiones Code Climate → Qlty
 
 
 
