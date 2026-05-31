@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
+|  Ricardo Sevilla Soba                |     0-0     |    0-1    |     2-24    |      2-7     |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
+|  Ricardo Sevilla Soba                |     4-19    |    3-15     |    0-4     |    0-2     |    0-3     |     0-0    |    22-96,25 |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
+|  Ricardo Sevilla Soba                |    0-0       |     3-18      |     6-50      |     22-96,25 |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
@@ -36,7 +36,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | TLLOC    |
 |------------------|----------|----------|
-|                  |          |          |
+|  Ricardo Sevilla Soba                |       1-1   |    2-7|
 |                  |          |          |
 |                  |          |          |
 |                  |          |          |
