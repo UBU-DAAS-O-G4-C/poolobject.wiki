@@ -56,15 +56,16 @@
 | Fuente de medición   |            Sección de "Pricing" o "Legal/License" en el sitio web de la herramienta              |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | 	Grado de integración con ecosistemas de repositorios.					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |               Determinar la compatibilidad de la herramienta con las plataformas de gestión de proyectos del equipo (GitHub, GitLab, Bitbucket).           |
+| Método de aplicación | Inspección de la documentación técnica y de la interfaz de configuración de la herramienta.                         |
+| Medición fórmula     |     X=Número de plataformas integradas soportadas.                     |
+| Interpretación       |        Mayor es mejor. 0≤X. Se considera óptimo si X≥3 (soporta las tres principales). 
+                  |
+| Tipo escala          |        Ordinal o de Razón.                  |
+| Tipo medida          |      Directa (basada en recuento de funcionalidades)                    |
+| Fuente de medición   |        Documentación oficial de la herramienta o Marketplace de GitHub                  |
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
