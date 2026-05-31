@@ -45,15 +45,15 @@
 
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | 	Apertura y coste de la licencia de uso					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |       Caracterizar el modelo de explotación (Open Source, Propietario, Freemium) para evaluar costes y restricciones legales.                   |
+| Método de aplicación |         Análisis de los términos de servicio y página de precios de la aplicación.                 |
+| Medición fórmula     |            Clasificación categórica según el modelo (Ej: 1: GPL/MIT, 2: Propietaria/Pago, 3: Freemium/SaaS limitado)              |
+| Interpretación       |     Depende del presupuesto del proyecto. Generalmente se prefiere Open Source (1) para entornos académicos o Freemium para pruebas rápidas                     |
+| Tipo escala          |       Nominal.                    |
+| Tipo medida          |       Directa (por categorización)                   |
+| Fuente de medición   |            Sección de "Pricing" o "Legal/License" en el sitio web de la herramienta              |
 
 
 | Nombre medida 6      | 						  |
