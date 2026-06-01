@@ -16,7 +16,7 @@ Ofrece soporte para varios lenguajes de programación populares, aunque su cober
 
 En la medida de exportación de resultados, CodeScene permite generar informes personalizados, obteniendo un valor de 1 según los criterios definidos para la evaluación.
 
-Respecto al número de métricas de código que calcula, la documentación identifica aproximadamente entre 25 y 30 métricas y biomarcadores relacionados con salud del código, hotspots, complejidad, riesgos técnicos y aspectos organizativos del desarrollo. Este elevado nivel de detalle proporciona una visión amplia del estado del proyecto.
+Respecto al número de métricas de código que calcula, la documentación identifica aproximadamente entre 25 y 30 métricas y biomarcadores relacionados con salud del código dependiendo del tipo de lenguaje y se toma como referencia el más alto, hotspots, complejidad, riesgos técnicos y aspectos organizativos del desarrollo. Este elevado nivel de detalle proporciona una visión amplia del estado del proyecto.
 
 En cuanto al número de indicadores gráficos, la herramienta incorpora 7 elementos visuales principales: dashboard principal, mapa de hotspots, gráfico de tendencia de salud del código, panel de biomarcadores, gráfico de actividad de commits, dashboard para monitorización en tiempo real y visor de revisión virtual de código. Destaca especialmente por su enfoque visual y la variedad de representaciones gráficas.
 
