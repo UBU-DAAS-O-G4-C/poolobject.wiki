@@ -2,41 +2,13 @@ En este apartado se recogen la temática de los componentes/aplicaciones softwar
 
 La tabla se tiene que rellenar con los datos concretos de los resultados de cada estudiante o grupo de estudiantes
 
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
-
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno2/Grupo2   | Componente 21                                        |              |
-| Alumno2/Grupo2   | Componente 22                                        |              |
-| Alumno2/Grupo2   | Componente 23                                        |              |
-| Alumno2/Grupo2   | Componente 24                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
-
-
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno3/Grupo3   | Componente 31                                        |              |
-| Alumno3/Grupo3   | Componente 32                                        |              |
-| Alumno3/Grupo3   | Componente 33                                        |              |
-| Alumno3/Grupo3   | Componente 34                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
-
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
 | Ricardo Sevilla Soba/Grupo4   | Shopizer - sm-core. Shopizer es una plataforma de comercio electrónico de código abierto, que está desarrollada en Java y basada en el framework Spring. En este trabajo he analizado el módulo sm-core, encargado de implementar la lógica de negocio central del sistema, incluyendo la gestión de productos, catálogos, pedidos y servicios internos que soportan las operaciones principales de la aplicación.                                      |   21209           |
 | Alumno4/Grupo4   | Componente 42                                        |              |
 | Alumno4/Grupo4   | Componente 43                                        |              |
-| Alumno4/Grupo4   | Componente 44                                        |              |
+| Zeldan Javier Campos Cordero/Grupo4   | Enonic XP. Plataforma de gestión de contenidos y experiencia digital (CMS/DXP) de código abierto desarrollada principalmente en Java. Proporciona funcionalidades para la creación de sitios web, gestión de contenido estructurado, servicios de datos y aplicaciones empresariales mediante una arquitectura modular orientada a APIs y entornos headless.                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
