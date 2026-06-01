@@ -100,13 +100,13 @@ Nombre medida 9 | Número de indicadores gráficos
 
 | Nombre medida 10     | 	Análisis de deuda técnica					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Identificar si la herramienta cuantifica el esfuerzo (tiempo o coste) necesario para corregir el código mal diseñado o con defectos.                |
+| Método de aplicación | Inspección técnica de la funcionalidad de la herramienta para detectar si ofrece un valor de "Technical Debt" o "Remediation Effort".                |
+| Medición fórmula     | X=1 si la herramienta calcula y muestra la deuda técnica; X=0 si no dispone de esta funcionalidad.                          |
+| Interpretación       | El valor 1 es deseable, ya que permite una mejor gestión de la mantenibilidad del software a largo plazo.                          |
+| Tipo escala          | Nominal (Dicotómica: Sí/No).                          |
+| Tipo medida          | Directa                         |
+| Fuente de medición   | Interfaz de usuario de la herramienta o documentación técnica sobre métricas de mantenibilidad.                          |
 
 | Nombre medida 11     | Gestión de revisiones manuales y falsos positivos						  |
 |----------------------|--------------------------|
