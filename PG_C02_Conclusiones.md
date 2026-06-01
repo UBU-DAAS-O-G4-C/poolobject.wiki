@@ -6,6 +6,7 @@ Respecto al número de métricas de código que calcula, la herramienta presenta
 
 En cuanto al número de indicadores gráficos, SonarQube dispone de 5 tipos de visualizaciones en sus dashboards: Count (valor numérico), Rating badge (insignia), Line chart (líneas), Pie chart (circular) y Donut chart (anillo), facilitando la interpretación de los resultados obtenidos.
 
+SonarQube destaca por su modelo de licencia Open Core, siendo la versión Community ideal para entornos académicos. Ofrece una integración total con GitHub, GitLab y Bitbucket, y su análisis de deuda técnica mediante el modelo SQALE es el más robusto, permitiendo cuantificar el esfuerzo de remediación en tiempo real.
 
 ## Conclusiones Codebeat  → Codescene
 
@@ -15,6 +16,7 @@ Respecto al número de métricas de código que calcula, la documentación ident
 
 En cuanto al número de indicadores gráficos, la herramienta incorpora 7 elementos visuales principales: dashboard principal, mapa de hotspots, gráfico de tendencia de salud del código, panel de biomarcadores, gráfico de actividad de commits, dashboard para monitorización en tiempo real y visor de revisión virtual de código. Destaca especialmente por su enfoque visual y la variedad de representaciones gráficas.
 
+Su modelo de licencia comercial se basa en autores activos, lo que puede ser costoso para equipos grandes. Garantiza la integración con los tres principales repositorios y sobresale en el análisis de deuda técnica, ya que es la única herramienta que la vincula con el impacto financiero y el historial de Git.
 
 ## Conclusiones Codacy
 
@@ -24,6 +26,8 @@ Respecto al número de métricas de código que calcula, la herramienta proporci
 
 En cuanto al número de indicadores gráficos, Codacy presenta 4 áreas principales de visualización en su Repository Dashboard: Evolution Chart, Issues Breakdown, Coverage y Open Pull Requests. Estas visualizaciones facilitan el seguimiento del estado general del repositorio.
 
+Codacy utiliza un modelo de suscripción SaaS muy accesible para proyectos Open Source. Ofrece integración nativa con los repositorios evaluados y un análisis de deuda técnica simplificado mediante un ratio porcentual y tiempo estimado, facilitando una gestión ágil de la mantenibilidad.
+
 ## Conclusiones Code Climate → Qlty
 
 En la medida de exportación de resultados, Qlty permite trabajar con datos de cobertura y resultados generados por diferentes herramientas de análisis, obteniendo un valor de 1 según el criterio definido para esta evaluación.
@@ -32,5 +36,6 @@ Respecto al número de métricas de código que calcula, Qlty proporciona siete 
 
 En cuanto al número de indicadores gráficos, la herramienta dispone de 5 visualizaciones principales: gráfico de tendencia de cobertura en el tiempo (Coverage Trend), insignias de calificación A-F (Coverage Ratings), mapa de hotspots de cobertura, vista de cobertura por directorios y visualización diferencial de cobertura en pull requests. Estos indicadores permiten analizar la evolución temporal y la distribución de la calidad del proyecto.
 
+Qlty presenta una licencia Freemium equilibrada. Su integración con repositorios es fluida y su análisis de deuda técnica se centra en la mantenibilidad, utilizando un sistema de grados (A-F) muy intuitivo para identificar rápidamente archivos degradados.
 
 ## Conclusión de general 
