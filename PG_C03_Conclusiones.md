@@ -111,9 +111,10 @@ Detectada en clases de lógica de negocio densa como `OrderServiceImpl`.
 
 Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentación para mejorar la mantenibilidad.
 
-### Reflexiones personales por autor
+# Reflexiones personales por autor
 
 **Ricardo Sevilla Soba (Shopizer - sm-core):**
+
 Debido al gran tamaño de Shopizer, me centré exclusivamente en el módulo sm-core (21.209 líneas), que implementa la lógica de negocio central.
 
 Con SourceMeter obtuve cientos de medidas (paquetes, clases y métodos), lo que demuestra que la evaluación automatizada es necesaria en proyectos reales.
