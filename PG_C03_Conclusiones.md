@@ -1,80 +1,112 @@
-Conclusiones: Intervalos de medidas y valores anómalos
+# Conclusiones: Intervalos de Medidas y Valores Anómalos
 
-Este informe analiza los resultados obtenidos tras aplicar el proceso de medición para identificar entidades del sistema con medidas anómalas mediante el cálculo de intervalos de valores recomendables (valores umbrales). El análisis se basa en un experimento empírico colaborativo entre los integrantes del Grupo 4.  
+Este informe analiza los resultados obtenidos tras aplicar el proceso de medición para identificar entidades del sistema con medidas anómalas mediante el cálculo de intervalos de valores recomendables (valores umbrales). El análisis se basa en un experimento empírico colaborativo entre los integrantes del Grupo 4.
 
-Análisis Desglosado por Características y Autores
-Métricas de paquetes
-Estas métricas analizan la estructura y estabilidad de los paquetes a nivel general .  
+# Análisis Desglosado por Características y Autores
 
+## Métricas de Paquetes
 
-NA (Número de atributos): Todos los participantes (Ricardo, Miguel Ángel y Zeldan) presentan un intervalo de 0-0, indicando que no hay atributos definidos a este nivel.  
+Estas métricas analizan la estructura y estabilidad de los paquetes a nivel general.
 
+### NA (Número de Atributos)
 
-NCL (Número de clases): Se observa variabilidad; mientras Miguel Ángel (Broadleaf Framework) reporta un intervalo de 1-5, Zeldan alcanza valores de hasta 11, sugiriendo distintas estrategias de modularización de componentes.  
+Todos los participantes (Ricardo, Miguel Ángel y Zeldan) presentan un intervalo de **0-0**, indicando que no hay atributos definidos a este nivel.
 
-NM (Número de métodos): Existe una gran dispersión; Broadleaf presenta un rango de 2-36, reflejando la alta densidad funcional de un framework empresarial frente a proyectos de menor escala.  
+### NCL (Número de Clases)
 
+Se observa variabilidad; mientras Miguel Ángel (Broadleaf Framework) reporta un intervalo de **1-5**, Zeldan alcanza valores de hasta **11**, sugiriendo distintas estrategias de modularización de componentes.
 
-TLLOC (Tamaño del paquete): Miguel Ángel destaca con un rango de 65.75 - 672, evidenciando paquetes significativamente más extensos que los de Ricardo (2-7).  
+### NM (Número de Métodos)
 
-Métricas de clases (Chidamber y Kemerer)
-Se evalúa el diseño orientado a objetos y la complejidad de las clases .  
+Existe una gran dispersión; Broadleaf presenta un rango de **2-36**, reflejando la alta densidad funcional de un framework empresarial frente a proyectos de menor escala.
 
+### TLLOC (Tamaño del Paquete)
 
-WMC (Complejidad): Los intervalos varían considerablemente; se establece 15 como el umbral crítico (Q3) para Broadleaf; cualquier clase que supere este valor se clasifica como entidad anómala.  
+Miguel Ángel destaca con un rango de **65.75 - 672**, evidenciando paquetes significativamente más extensos que los de Ricardo (**2-7**).
 
+## Métricas de Clases (Chidamber y Kemerer)
 
-RFC y CBO (Acoplamiento): Los valores se mantienen bajos en todos los casos (0-4), indicando un bajo acoplamiento y una interacción controlada entre objetos .  
+Se evalúa el diseño orientado a objetos y la complejidad de las clases.
 
+### WMC (Complejidad)
 
-LCOM5 (Falta de cohesión): Los resultados son óptimos (0-3), lo que sugiere una alta cohesión interna en las clases analizadas .  
+Los intervalos varían considerablemente; se establece **15** como el umbral crítico (Q3) para Broadleaf. Cualquier clase que supere este valor se clasifica como entidad anómala.
 
+### RFC y CBO (Acoplamiento)
 
-DIT y NOC (Herencia): Todos los autores reportan valores entre 0 y 1, lo que refleja jerarquías de herencia planas y una clara preferencia por la composición sobre la especialización profunda .  
+Los valores se mantienen bajos en todos los casos (**0-4**), indicando un bajo acoplamiento y una interacción controlada entre objetos.
 
-Tamaño por clases (Lorenz y Kidd)
-Análisis del tamaño estructural para detectar posibles "God Objects" .  
+### LCOM5 (Falta de Cohesión)
 
+Los resultados son óptimos (**0-3**), lo que sugiere una alta cohesión interna en las clases analizadas.
 
-NM (Número de métodos): Ricardo presenta el intervalo más amplio (3-18), seguido de Miguel Ángel (1-12), lo que indica que algunas clases concentran gran parte de la funcionalidad .  
+### DIT y NOC (Herencia)
 
-NOS (Número de sentencias): Ricardo muestra clases más densas (6-50) frente a Miguel Ángel (1-26), reflejando lógicas internas más extensas.
+Todos los autores reportan valores entre **0 y 1**, lo que refleja jerarquías de herencia planas y una clara preferencia por la composición sobre la especialización profunda.
 
+## Tamaño por Clases (Lorenz y Kidd)
 
-TLLOC: Los proyectos con mayor volumen de código (Broadleaf y Ricardo) presentan los valores más altos, correlacionándose directamente con la escala del software analizado.  
+Análisis del tamaño estructural para detectar posibles *God Objects*.
 
-Métricas de métodos
-Evaluación de la complejidad atómica de la implementación.  
+### NM (Número de Métodos)
 
+Ricardo presenta el intervalo más amplio (**3-18**), seguido de Miguel Ángel (**1-12**), lo que indica que algunas clases concentran gran parte de la funcionalidad.
 
-McCC (Complejidad ciclomática de McCabe): Todos los integrantes convergen en un intervalo de 1-1, indicando que los métodos son lineales y carecen de estructuras de control anidadas complejas .  
+### NOS (Número de Sentencias)
 
-TLLOC: Los métodos mantienen un tamaño reducido (3-7 líneas), lo que facilita enormemente el mantenimiento y la realización de pruebas unitarias.
+Ricardo muestra clases más densas (**6-50**) frente a Miguel Ángel (**1-26**), reflejando lógicas internas más extensas.
 
-Conclusión de Convergencia y Reflexión Estadística
-1. ¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana?
-No necesariamente. Existe convergencia en métricas de diseño como DIT o McCC (valores bajos en todos los proyectos), pero una gran dispersión en métricas de tamaño (TLLOC) debido a la escala de los sistemas. La media ponderada por NCLOC aplicada en esta práctica es fundamental para que los proyectos grandes no distorsionen los umbrales de los pequeños, obteniendo valores recomendados más precisos.  
+### TLLOC
 
-2. ¿Es posible la evaluación automatizada de un proyecto a través de sus métricas?
-Sí, es posible establecer umbrales basados en percentiles (Q1 y Q3) para que herramientas como SourceMeter o RefactorIt identifiquen automáticamente componentes anómalos. No obstante, el juicio humano sigue siendo necesario para contextualizar el dominio del software analizado.  
+Los proyectos con mayor volumen de código (Broadleaf y Ricardo) presentan los valores más altos, correlacionándose directamente con la escala del software analizado.
 
-3. ¿Los valores de las métricas pueden depender de los tipos de software?
-Totalmente. Un framework empresarial (Broadleaf) requiere mayor acoplamiento controlado y tamaño por su naturaleza de servicio, a diferencia de una aplicación simple o un sistema embebido.  
+## Métricas de Métodos
 
-4. ¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles?
-Sí, el proceso influye directamente en el producto final. Sería muy valioso incluir métricas de proceso como:  
+Evaluación de la complejidad atómica de la implementación.
 
-Número de commits por desarrollador y frecuencia de commits.  
+### McCC (Complejidad Ciclomática de McCabe)
 
-Número de issues abiertos/cerrados (gestión de tareas).  
+Todos los integrantes convergen en un intervalo de **1-1**, indicando que los métodos son lineales y carecen de estructuras de control anidadas complejas.
 
-Cobertura de tests automatizados y tiempo medio de resolución de bugs.  
+### TLLOC
 
-Historial de revisiones por archivo/clase para correlacionar con deuda técnica.  
+Los métodos mantienen un tamaño reducido (**3-7 líneas**), lo que facilita enormemente el mantenimiento y la realización de pruebas unitarias.
 
-Identificación de Componentes Anómalos
-Tras el análisis estadístico, se han detectado las siguientes anomalías basadas en la superación de los umbrales Q3 ponderados:  
+# Conclusión de Convergencia y Reflexión Estadística
 
-Anomalía de Complejidad (WMC > 15): Detectada en clases de lógica de negocio densa como OrderServiceImpl.
+## 1. ¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana?
 
-Anomalía de Tamaño de Paquete (TLLOC > 672): Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentación para mejorar la mantenibilidad.
+No necesariamente. Existe convergencia en métricas de diseño como **DIT** o **McCC** (valores bajos en todos los proyectos), pero una gran dispersión en métricas de tamaño (**TLLOC**) debido a la escala de los sistemas.
+
+La media ponderada por **NCLOC** aplicada en esta práctica es fundamental para que los proyectos grandes no distorsionen los umbrales de los pequeños, obteniendo valores recomendados más precisos.
+
+## 2. ¿Es posible la evaluación automatizada de un proyecto a través de sus métricas?
+
+Sí, es posible establecer umbrales basados en percentiles (**Q1** y **Q3**) para que herramientas como SourceMeter o RefactorIt identifiquen automáticamente componentes anómalos.
+
+No obstante, el juicio humano sigue siendo necesario para contextualizar el dominio del software analizado.
+
+## 3. ¿Los valores de las métricas pueden depender de los tipos de software?
+
+Totalmente. Un framework empresarial (Broadleaf) requiere mayor acoplamiento controlado y tamaño por su naturaleza de servicio, a diferencia de una aplicación simple o un sistema embebido.
+
+## 4. ¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles?
+
+Sí, el proceso influye directamente en el producto final. Sería muy valioso incluir métricas de proceso como:
+
+- Número de commits por desarrollador y frecuencia de commits.
+- Número de issues abiertos/cerrados (gestión de tareas).
+- Cobertura de tests automatizados y tiempo medio de resolución de bugs.
+- Historial de revisiones por archivo o clase para correlacionar con deuda técnica.
+
+# Identificación de Componentes Anómalos
+
+Tras el análisis estadístico, se han detectado las siguientes anomalías basadas en la superación de los umbrales Q3 ponderados:
+
+## Anomalía de Complejidad (WMC > 15)
+
+Detectada en clases de lógica de negocio densa como `OrderServiceImpl`.
+
+## Anomalía de Tamaño de Paquete (TLLOC > 672)
+
+Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentación para mejorar la mantenibilidad.
