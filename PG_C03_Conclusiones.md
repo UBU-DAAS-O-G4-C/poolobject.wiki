@@ -131,9 +131,10 @@ DIT: 0-3 → herencia poco profunda, priorizando composición.
 La principal dificultad fue seleccionar un módulo representativo para que el análisis fuese viable. Aprendí que los umbrales no son absolutos y dependen del dominio y tamaño del proyecto.
 
 **Miguel Ángel Jódar de la Torre (Broadleaf):**
-*(Aquí pone su reflexión personal)*
+*(reflexión personal)*
 
 **Zeldan Javier Campos (Enonic XP):**
-*(Aquí pone su reflexión personal)*
+*(reflexión personal)*
 
 **Guillermo:**
+*(reflexión personal)*
