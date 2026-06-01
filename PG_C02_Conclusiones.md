@@ -58,7 +58,7 @@ Qlty ofrece soporte para más de 40 lenguajes y tecnologías mediante la integra
 
 En la medida de exportación de resultados, Qlty permite trabajar con datos de cobertura y resultados generados por diferentes herramientas de análisis, obteniendo un valor de 1 según el criterio definido para esta evaluación.
 
-Respecto al número de métricas de código que calcula, Qlty proporciona siete categorías principales de análisis: Duplication, Complexity, Maintainability, Security, Coverage, Size e Issues. Estas métricas cubren diferentes aspectos relacionados con la calidad y mantenibilidad del software.
+Respecto al número de métricas de código que calcula, Qlty proporciona siete métricas de análisis: Duplication, Complexity, Maintainability, Security, Coverage, Size e Issues. Estas métricas cubren diferentes aspectos relacionados con la calidad y mantenibilidad del software.
 
 En cuanto al número de indicadores gráficos, la herramienta dispone de 5 visualizaciones principales: gráfico de tendencia de cobertura en el tiempo (Coverage Trend), insignias de calificación A-F (Coverage Ratings), mapa de hotspots de cobertura, vista de cobertura por directorios y visualización diferencial de cobertura en pull requests. Estos indicadores permiten analizar la evolución temporal y la distribución de la calidad del proyecto.
 
