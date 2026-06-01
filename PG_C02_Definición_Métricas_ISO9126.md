@@ -43,9 +43,27 @@
 | Tipo medida          | Count                                                                        |
 | Fuente de medición   | Documentación del proveedor                                                  |
 
+| Nombre medida 5     | 	Número de caracteristicas ISO/IEC 25000					  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
 
+| Nombre medida 6     | Configuración de reglas/issues/heurísticas de calidad					  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
 
-| Nombre medida 5      | 	Apertura y coste de la licencia de uso					  |
+| Nombre medida 7      | 	Apertura y coste de la licencia de uso					  |
 |----------------------|--------------------------|
 | Propósito            |       Caracterizar el modelo de explotación (Open Source, Propietario, Freemium) para evaluar costes y restricciones legales.                   |
 | Método de aplicación |         Análisis de los términos de servicio y página de precios de la aplicación.                 |
@@ -56,7 +74,7 @@
 | Fuente de medición   |            Sección de "Pricing" o "Legal/License" en el sitio web de la herramienta              |
 
 
-| Nombre medida 6      | 	Grado de integración con ecosistemas de repositorios.					  |
+| Nombre medida 8      | 	Grado de integración con ecosistemas de repositorios.					  |
 |----------------------|--------------------------|
 | Propósito            | Determinar la compatibilidad de la herramienta con las plataformas de gestión de proyectos del equipo (GitHub, GitLab, Bitbucket).           |
 | Método de aplicación | Inspección de la documentación técnica y de la interfaz de configuración de la herramienta.                         |
@@ -66,25 +84,7 @@
 | Tipo medida          |      Directa (basada en recuento de funcionalidades)                    |
 | Fuente de medición   |        Documentación oficial de la herramienta o Marketplace de GitHub                  |
 
-| Nombre medida 7     | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
 
-| Nombre medida 8     | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
 
 
 Nombre medida 9 | Número de indicadores gráficos
@@ -98,7 +98,7 @@ Nombre medida 9 | Número de indicadores gráficos
 | Fuente de medición | Documentación oficial del proveedor y análisis de la interfaz de usuario. |
 
 
-| Nombre medida 10     | 						  |
+| Nombre medida 10     | 	Análisis de deuda técnica					  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -108,7 +108,7 @@ Nombre medida 9 | Número de indicadores gráficos
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | Gestión de revisiones manuales y falsos positivos						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
