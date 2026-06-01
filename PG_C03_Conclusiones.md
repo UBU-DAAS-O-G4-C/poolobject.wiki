@@ -113,7 +113,7 @@ Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentaci�
 
 # Reflexiones personales por autor
 
-**Ricardo Sevilla Soba (Shopizer - sm-core):**
+## Ricardo Sevilla Soba (Shopizer - sm-core):
 
 Debido al gran tamaño de Shopizer, me centré exclusivamente en el módulo sm-core (21.209 líneas), que implementa la lógica de negocio central.
 
@@ -131,11 +131,11 @@ DIT: 0-3 → herencia poco profunda, priorizando composición.
 
 La principal dificultad fue seleccionar un módulo representativo para que el análisis fuese viable. Aprendí que los umbrales no son absolutos y dependen del dominio y tamaño del proyecto.
 
-**Miguel Ángel Jódar de la Torre (Broadleaf):**
+## Miguel Ángel Jódar de la Torre (Broadleaf):
 *(reflexión personal)*
 
-**Zeldan Javier Campos (Enonic XP):**
+## Zeldan Javier Campos (Enonic XP):
 *(reflexión personal)*
 
-**Guillermo:**
+## Guillermo:
 *(reflexión personal)*
