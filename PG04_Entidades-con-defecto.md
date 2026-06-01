@@ -97,10 +97,10 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos entre clases – Responsabilidad**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+| Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | líneas 120-250 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| CBO alto, uso intensivo de datos externos | Detectado con InCode |
+| Feature Envy | Método | org.jfree.chart.renderer.xy.ClusteredXYBarRenderer.drawItem | líneas 150-280 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/ClusteredXYBarRenderer.java)| CBO alto, acceso frecuente a datos de otras clases | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
