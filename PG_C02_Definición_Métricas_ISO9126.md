@@ -45,23 +45,25 @@
 
 | Nombre medida 5     | 	Número de caracteristicas ISO/IEC 25000					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Medir en qué grado la herramienta evalúa características de calidad del software recogidas en el modelo ISO/IEC 25000/SQuaRE, como mantenibilidad, fiabilidad, seguridad, eficiencia, compatibilidad, portabilidad, usabilidad o adecuación funcional.                          |
+| Método de aplicación |Identificar y contar las características de calidad que son evaluadas explícitamente por la herramienta a partir de su documentación oficial, sus métricas de análisis y las funcionalidades disponibles en la plataforma.                          |
+| Medición fórmula     |X = A, donde A = número de características ISO/IEC 25000 cubiertas por la herramienta.                          |
+| Interpretación       | X ≥ 0. Cuanto mayor sea el valor de X, mayor será la cobertura de criterios de calidad del software ofrecida por la herramienta.                         |
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  Count                        |
+| Fuente de medición   |  Documentación oficial de la herramienta y especificación ISO/IEC 25000/SQuaRE.                        |
 
 | Nombre medida 6     | Configuración de reglas/issues/heurísticas de calidad					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Evaluar si la herramienta permite adaptar el análisis de calidad a las necesidades concretas del proyecto mediante la configuración de reglas, issues, perfiles o heurísticas de calidad.                         |
+| Método de aplicación | Revisar en la documentación y en la propia herramienta si es posible activar, desactivar, modificar o crear reglas de análisis, configurar perfiles de calidad, excluir ficheros o definir criterios personalizados de revisión.                         |
+| Medición fórmula     |X = 0 si la herramienta no permite configuración de reglas, issues o heurísticas.
+X = 1 si la herramienta permite configurar reglas, issues, perfiles o heurísticas de calidad.                          |
+| Interpretación       |  X = 0 indica ausencia de personalización.
+X = 1 indica que la herramienta puede adaptarse a las necesidades del proyecto o del equipo de desarrollo.                        |
+| Tipo escala          |   Binaria                       |
+| Tipo medida          |   X ∈ {0,1}                       |
+| Fuente de medición   |   Documentación oficial de la herramienta y análisis de sus opciones de configuración.                       |
 
 | Nombre medida 7      | 	Apertura y coste de la licencia de uso					  |
 |----------------------|--------------------------|
@@ -110,10 +112,12 @@ Nombre medida 9 | Número de indicadores gráficos
 
 | Nombre medida 11     | Gestión de revisiones manuales y falsos positivos						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Evaluar la capacidad de la herramienta para gestionar manualmente los resultados del análisis, permitiendo revisar incidencias, aceptar excepciones o marcar determinados hallazgos como falsos positivos.                         |
+| Método de aplicación |  Comprobar si la herramienta permite revisar issues detectados, añadir comentarios o justificaciones, ignorar incidencias, aceptar riesgos o clasificar resultados como falsos positivos desde la interfaz o mediante configuración.                        |
+| Medición fórmula     | X = 0 si la herramienta no permite gestionar revisiones manuales ni falsos positivos.
+X = 1 si la herramienta permite gestionar revisiones manuales, ignorar incidencias justificadas o marcar falsos positivos.                         |
+| Interpretación       | X = 0 indica que todos los resultados detectados se tratan como válidos sin posibilidad clara de revisión manual.
+X = 1 indica que la herramienta permite una gestión más realista de los resultados, diferenciando problemas reales de falsos positivos o excepciones justificadas.                         |
+| Tipo escala          |Binaria                          |
+| Tipo medida          |   X ∈ {0,1}                       |
+| Fuente de medición   |   Documentación oficial de la herramienta y revisión de las funcionalidades de gestión de incidencias.                       |
