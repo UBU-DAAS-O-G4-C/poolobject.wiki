@@ -10,6 +10,12 @@ En cuanto al número de indicadores gráficos, SonarQube dispone de 5 tipos de v
 
 SonarQube destaca por su modelo de licencia Open Core, siendo la versión Community ideal para entornos académicos. Ofrece una integración total con GitHub, GitLab y Bitbucket, y su análisis de deuda técnica mediante el modelo SQALE es el más robusto, permitiendo cuantificar el esfuerzo de remediación en tiempo real.
 
+Respecto al número de características de la norma ISO/IEC 25000 que evalúa, SonarQube cubre entre 7 y 8 características: seguridad, fiabilidad, mantenibilidad, eficiencia, portabilidad, compatibilidad, usabilidad y adecuación funcional. Es la herramienta con mayor cobertura dentro de la comparativa realizada.
+
+En cuanto a la configuración de reglas, issues y heurísticas de calidad, SonarQube destaca por su sistema de Quality Profiles, que permite activar o desactivar reglas, ajustar parámetros, heredar perfiles existentes y crear perfiles personalizados para cada lenguaje. Por ello, obtiene un valor de 1 en esta métrica.
+
+En la gestión de revisiones manuales y falsos positivos, SonarQube permite marcar incidencias como False Positive o Accepted, de forma que los resultados del análisis pueden revisarse y adaptarse al contexto real del proyecto. Por ello, también obtiene un valor de 1 en esta métrica.
+
 ## Conclusiones Codebeat  → Codescene
 
 Ofrece soporte para varios lenguajes de programación populares, aunque su cobertura es más limitada en comparación con otras soluciones del mercado. Su funcionamiento está orientado principalmente al modelo Software as a Service (SaaS), por lo que depende de una plataforma cloud para realizar los análisis.
@@ -21,6 +27,12 @@ Respecto al número de métricas de código que calcula, la documentación ident
 En cuanto al número de indicadores gráficos, la herramienta incorpora 7 elementos visuales principales: dashboard principal, mapa de hotspots, gráfico de tendencia de salud del código, panel de biomarcadores, gráfico de actividad de commits, dashboard para monitorización en tiempo real y visor de revisión virtual de código. Destaca especialmente por su enfoque visual y la variedad de representaciones gráficas.
 
 Su modelo de licencia comercial se basa en autores activos, lo que puede ser costoso para equipos grandes. Garantiza la integración con los tres principales repositorios y sobresale en el análisis de deuda técnica, ya que es la única herramienta que la vincula con el impacto financiero y el historial de Git.
+
+Respecto al número de características de la norma ISO/IEC 25000 que evalúa, CodeScene cubre aproximadamente 6 características: mantenibilidad, fiabilidad, eficiencia, portabilidad, compatibilidad y seguridad entendida desde el análisis de riesgos y deuda técnica. Su enfoque no se limita al análisis estático tradicional, sino que también tiene en cuenta la evolución histórica del repositorio.
+
+En cuanto a la configuración de reglas, issues y heurísticas de calidad, CodeScene permite trabajar con Goals, que sirven para clasificar hotspots, definir objetivos de refactorización, supervisar código crítico o marcar zonas como No Problem. Esto permite adaptar el análisis al contexto del proyecto, por lo que obtiene un valor de 1.
+
+En la gestión de revisiones manuales y falsos positivos, CodeScene permite usar la categoría No Problem para indicar que un hotspot no se considera un problema real, que será reemplazado o que puede tratarse como falso positivo. Por ello, obtiene un valor de 1.
 
 ## Conclusiones Codacy
 
@@ -34,6 +46,12 @@ En cuanto al número de indicadores gráficos, Codacy presenta 4 áreas principa
 
 Codacy utiliza un modelo de suscripción SaaS muy accesible para proyectos Open Source. Ofrece integración nativa con los repositorios evaluados y un análisis de deuda técnica simplificado mediante un ratio porcentual y tiempo estimado, facilitando una gestión ágil de la mantenibilidad.
 
+Respecto al número de características de la norma ISO/IEC 25000 que evalúa, Codacy cubre entre 4 y 5 características principales: mantenibilidad, seguridad, fiabilidad, compatibilidad y parcialmente eficiencia. Sus métricas permiten analizar complejidad, duplicación, incidencias, cobertura, vulnerabilidades y secretos.
+
+En cuanto a la configuración de reglas, issues y heurísticas de calidad, Codacy permite personalizar el análisis mediante archivos de configuración del repositorio y mediante la configuración de herramientas y patrones de código. Esto permite adaptar la revisión automática a las necesidades del equipo, por lo que obtiene un valor de 1.
+
+En la gestión de revisiones manuales y falsos positivos, Codacy permite gestionar incidencias detectadas y, en análisis de Pull Requests, puede señalar posibles falsos positivos para su revisión. Por ello, obtiene un valor de 1 en esta métrica.
+
 ## Conclusiones Code Climate → Qlty
 
 Qlty ofrece soporte para más de 40 lenguajes y tecnologías mediante la integración de más de 70 herramientas de análisis estático, lo que le proporciona una elevada compatibilidad con proyectos multilenguaje. Además, dispone de una versión CLI que puede ejecutarse localmente y complementarse con Qlty Cloud, permitiendo un modelo híbrido de trabajo.
@@ -45,6 +63,12 @@ Respecto al número de métricas de código que calcula, Qlty proporciona siete 
 En cuanto al número de indicadores gráficos, la herramienta dispone de 5 visualizaciones principales: gráfico de tendencia de cobertura en el tiempo (Coverage Trend), insignias de calificación A-F (Coverage Ratings), mapa de hotspots de cobertura, vista de cobertura por directorios y visualización diferencial de cobertura en pull requests. Estos indicadores permiten analizar la evolución temporal y la distribución de la calidad del proyecto.
 
 Qlty presenta una licencia Freemium equilibrada. Su integración con repositorios es fluida y su análisis de deuda técnica se centra en la mantenibilidad, utilizando un sistema de grados (A-F) muy intuitivo para identificar rápidamente archivos degradados.
+
+Respecto al número de características de la norma ISO/IEC 25000 que evalúa, Qlty cubre aproximadamente 4 características principales: mantenibilidad, seguridad, fiabilidad y eficiencia. La herramienta se centra especialmente en duplicación, complejidad, cobertura, issues, tamaño del código y análisis de seguridad.
+
+En cuanto a la configuración de reglas, issues y heurísticas de calidad, Qlty permite personalizar el análisis mediante el archivo `.qlty/qlty.toml`, donde pueden configurarse exclusiones, plugins y reglas de triage. Por ello, obtiene un valor de 1.
+
+En la gestión de revisiones manuales y falsos positivos, Qlty permite ignorar incidencias desde la interfaz web, incluyendo la opción explícita de ignorar un issue como falso positivo. También permite definir reglas de ignorado por fichero, ruta o patrón. Por ello, obtiene un valor de 1.
 
 ## Conclusión de general 
 
