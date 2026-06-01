@@ -6,10 +6,10 @@
 | Número de métricas de código que calcula	         |  [5](https://docs.codacy.com/codacy-api/examples/obtaining-code-quality-metrics-for-files/)       | [25-30](https://docs.enterprise.codescene.io/versions/4.0.14/guides/technical/biomarkers.html)	     |	[7](https://github.com/qltysh/qlty?code-quality-metrics#-code-quality-metrics)	        |[10 Principales (+88 secundarias)](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/metric-definitions)	        | 
 | Número de características ISO/IEC 25000	         |       | 	     |		        |	        | 
 |Configuración de reglas/issues/heuristica de calidad	         |        | 	     |		        |	        | 
-| Tipo de licencia	         |        | 	     |		        |	        | 
-| Integración con repositorios (GitHub,GitLab, Bitbucket	         |        | 	     |		        |	        | 
+| Tipo de licencia	         | [SaaS/Enterprise](https://www.codacy.com/pricing) | [Comercial por autores](https://codescene.com/pricing) | [Freemium/Business](https://qlty.sh/pricing) | [Open Core/Comercial](https://www.sonarsource.com/products/sonarqube/downloads/) | 
+| Integración con repositorios (GitHub, GitLab, Bitbucket) | [1 (Soporta los 3)](https://docs.codacy.com/repositories/integrating-code-repositories/) | [1 (Soporta los 3)](https://codescene.com/resources/faq#which-git-management-providers-does-codescene-support) | [1 (Soporta los 3)](https://docs.qlty.sh/getting-started/integration) | [1 (Soporta los 3)](https://docs.sonarsource.com/sonarqube/latest/devops-platform-integration/overview/) | 
 | Número de indicadores gráficos	         |    [4](https://docs.codacy.com/repositories/repository-dashboard/)    | 	[7](https://docs.enterprise.codescene.io/versions/3.6.14/guides/dashboards/dashboards.html)     |		[5](https://docs.qlty.sh/coverage/metrics#coverage-over-time)        | [5 (tipos de widget)](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/dashboards/viewing-and-managing-dashboards)	        | 
-| Análisis de deuda técnica	         |        | 	     |		        |	        | 
-| Gestión de revisiones manuales y falsos positivos	         |        | 	     |		        |	        | 
+| Análisis de deuda técnica	         | [1 (Ratio/Tiempo)](https://docs.codacy.com/releasenotes/codacy-features-overview/) | [1 (Impacto/Coste)](https://codescene.com/features/technical-debt) | [1 (Grados A-F)](https://docs.qlty.sh/features/maintainability) | [1 (Modelo SQALE)](https://docs.sonarsource.com/sonarqube/latest/user-guide/metric-definitions/#maintainability) | 
+| Gestión de revisiones manuales y falsos positivos	         |        | 	     |		        |	        |
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
