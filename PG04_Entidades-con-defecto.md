@@ -35,12 +35,12 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+| God Class | Clase | org.jfree.chart.renderer.category.LayeredBarRenderer | líneas 60-400 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/LayeredBarRenderer.java)| NLOC alto, complejidad alta, baja cohesión | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| NLOC alto, VG alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java)| NLOC alto, NOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java)| NLOC alto, LCOM alto | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
