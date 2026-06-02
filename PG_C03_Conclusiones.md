@@ -42,7 +42,7 @@ Los resultados son óptimos (**0-3**), lo que sugiere una alta cohesión interna
 
 ### DIT y NOC (Herencia)
 
-Todos los autores reportan valores entre **0 y 1**, lo que refleja jerarquías de herencia planas y una clara preferencia por la composición sobre la especialización profunda.
+Los valores de DIT son bajos en todos los proyectos (**0-3 en el caso más amplio**), reflejando jerarquías poco profundas. Miguel Ángel y Zeldan presentan los valores más restringidos (**0-1**), mientras que Ricardo y Guillermo alcanzan puntualmente profundidades de 2 y 3. El NOC es prácticamente nulo en todos los casos (**0-1**), lo que indica que no hay múltiples clases hijas, favoreciendo la composición sobre la herencia.
 
 ## Tamaño por Clases (Lorenz y Kidd)
 
@@ -66,11 +66,11 @@ Evaluación de la complejidad atómica de la implementación.
 
 ### McCC (Complejidad Ciclomática de McCabe)
 
-Todos los integrantes convergen en un intervalo de **1-1**, indicando que los métodos son lineales y carecen de estructuras de control anidadas complejas.
+Tres de los cuatro integrantes (Ricardo, Miguel Ángel y Zeldan) convergen en un intervalo de 1-1, indicando que sus métodos son lineales y carecen de estructuras de control anidadas complejas. Guillermo presenta un intervalo de 1-3, lo que indica que algunos de sus métodos incorporan condicionales básicas, algo habitual en un backend de microservicios con lógica de validación.
 
 ### TLLOC
 
-Los métodos mantienen un tamaño reducido (**3-7 líneas**), lo que facilita enormemente el mantenimiento y la realización de pruebas unitarias.
+Los métodos mantienen un tamaño reducido en todos los proyectos (**2-9 líneas en total**), lo que facilita enormemente el mantenimiento y la realización de pruebas unitarias.
 
 # Conclusión de Convergencia y Reflexión Estadística
 
