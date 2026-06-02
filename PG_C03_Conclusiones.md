@@ -116,7 +116,7 @@ Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentaci�
 
 ## Sobre la mediana: 
 
-### Sobre la moda:
+## Sobre la moda:
 
 Al analizar los datos de todos los proyectos del grupo, la moda permite identificar aquellas métricas o intervalos que se repiten con mayor frecuencia entre los distintos componentes medidos. En este caso, la moda es especialmente clara en las métricas con valores bajos y estables.
 
