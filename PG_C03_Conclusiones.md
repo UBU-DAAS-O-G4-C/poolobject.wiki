@@ -111,6 +111,18 @@ Detectada en clases de lógica de negocio densa como `OrderServiceImpl`.
 
 Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentación para mejorar la mantenibilidad.
 
+
+# Reflexiones adicionales sobre estadísticos y experiencia
+
+## Sobre la mediana: 
+
+## Sobre la moda: 
+
+## Dificultades encontradas: 
+Ricardo tuvo que centrarse en un submódulo (sm-core) por el gran tamaño de Shopizer. Zeldan gestionó un volumen masivo de datos (301k líneas). Miguel Ángel interpretó umbrales en un framework empresarial. .
+
+## Propuesta de mejora: 
+
 # Reflexiones personales por autor
 
 ## Ricardo Sevilla Soba (Shopizer - sm-core):
