@@ -154,5 +154,16 @@ A partir de los resultados obtenidos, he observado que la mayoría de las clases
 
 Considero que las métricas software constituyen una herramienta útil para apoyar la evaluación de la calidad del código y detectar posibles elementos susceptibles de mejora. Sin embargo, sus resultados deben complementarse con el análisis del contexto y de la arquitectura del sistema para obtener conclusiones realmente significativas.
 
-## Guillermo:
-*(reflexión personal)*
+### Guillermo Fernández Golpe — Ecommerce Microservice Backend App
+
+Para la realización de esta práctica he seleccionado el proyecto **Ecommerce Microservice Backend App**, un backend de comercio electrónico desarrollado en Java con Spring Boot y organizado mediante una arquitectura de microservicios. El proyecto encaja con la temática general del grupo, ya que también pertenece al ámbito del comercio electrónico, al igual que otros sistemas analizados como Shopizer o Broadleaf.
+
+El sistema está formado por distintos módulos funcionales, entre los que destacan `user-service`, `product-service`, `favourite-service`, `order-service`, `shipping-service` y `payment-service`. Cada uno de estos servicios se encarga de una parte concreta del dominio de la aplicación, como la gestión de usuarios, productos, favoritos, pedidos, envíos o pagos. Esta separación permite analizar el sistema de forma modular y facilita la identificación de métricas por paquetes, clases y métodos.
+
+A partir de los resultados obtenidos, se observa que el proyecto presenta valores intermedios en comparación con los demás proyectos del grupo. No alcanza el tamaño de sistemas grandes como Enonic XP, pero sí resulta más representativo que una aplicación pequeña, ya que contiene varios módulos y una estructura realista basada en servicios. El TLLOC total obtenido para el análisis ha sido de 6780 líneas, lo que permite obtener intervalos más útiles para la comparación estadística.
+
+En las métricas de paquetes se aprecia que los módulos tienen un tamaño moderado, con un intervalo TLLOC de 42-385. Esto indica que los paquetes no son excesivamente pequeños, pero tampoco llegan a concentrar cantidades extremas de código. En cuanto a las métricas de clases, el intervalo WMC de 2-13 muestra una complejidad controlada, sin superar el umbral crítico de 15 utilizado como referencia en el análisis del grupo. El acoplamiento CBO se mantiene entre 0 y 5, lo que refleja dependencias razonables entre clases.
+
+Las métricas de herencia también muestran valores bajos, con DIT entre 0 y 2 y NOC entre 0 y 1. Esto indica que el proyecto no depende de jerarquías de herencia profundas, sino que utiliza una estructura más plana y basada en componentes, algo habitual en aplicaciones Spring Boot. En las métricas de métodos, la complejidad ciclomática McCC se sitúa entre 1 y 3, por lo que la mayoría de los métodos son sencillos y no presentan estructuras de control excesivamente complejas.
+
+Como reflexión personal, considero que este proyecto resulta adecuado para la práctica porque tiene un tamaño suficiente para obtener métricas representativas, pero no es tan grande como para dificultar el análisis. Además, al estar dividido en microservicios, permite observar cómo una arquitectura modular puede ayudar a mantener valores razonables de tamaño, complejidad y acoplamiento. La principal conclusión es que las métricas estáticas son útiles para detectar posibles anomalías, pero deben interpretarse siempre teniendo en cuenta el tipo de sistema, su arquitectura y su finalidad.
