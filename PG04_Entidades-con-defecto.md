@@ -63,8 +63,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Conditional Complexity           |  Método         | org.jfree.chart.ChartFactory.createPieChart(...)            | Línea 358  [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java)          |   Complejidad ciclomática = 19, NPath = 3760                      |     PMD CyclomaticComplexity, NPathComplexity               |
+|    Confusing Conditional        |   Método        |    org.jfree.chart.ChartFactory.createPieChart(...)         | Línea 311   [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java)         |    Expresión ternaria compleja                     |           PMD ConfusingTernary         |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -87,7 +87,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|Speculative Generality            | Clase           |  org.jfree.chart.ChartFactory           | Línea 85 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java)         |     Clase abstracta sin métodos abstractos                      |   PMD AbstractClassWithoutAbstractMethod               | 
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -136,8 +136,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Method Argument Could Be Final          |  Método         |   org.jfree.chart.ChartFactory.createPieChart(...)          |  Líneas aproximadas 141-150.[URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartColor.java)       |    Múltiples parámetros de entrada                     |     PMD: MethodArgumentCouldBeFinal, revisión manual               |
+| Primitive Obsession           |  Método         |  org.jfree.chart.ChartColor.createDefaultPaintArray()           |  Líneas 161-188. [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartColor.java)            | Uso extensivo de constantes de colores                         |  PMD: UnnecessaryFullyQualifiedName            |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
