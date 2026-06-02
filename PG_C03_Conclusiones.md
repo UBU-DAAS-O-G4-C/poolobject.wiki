@@ -135,7 +135,12 @@ La principal dificultad fue seleccionar un módulo representativo para que el an
 *(reflexión personal)*
 
 ## Zeldan Javier Campos (Enonic XP):
-*(reflexión personal)*
+
+Para la realización de esta práctica he analizado el proyecto Enonic XP, una plataforma de gestión de contenidos y experiencia digital desarrollada en Java. El estudio de sus métricas me ha permitido comprender mejor cómo las características internas del código pueden evaluarse de forma objetiva mediante herramientas de análisis estático.
+
+A partir de los resultados obtenidos, he observado que la mayoría de las clases presentan valores moderados en métricas como WMC, RFC y CBO, lo que indica una complejidad y un nivel de dependencia razonables. Asimismo, los valores bajos de DIT y NOC sugieren que el proyecto no hace un uso excesivo de jerarquías de herencia complejas, favoreciendo la mantenibilidad y la comprensión del código.
+
+Considero que las métricas software constituyen una herramienta útil para apoyar la evaluación de la calidad del código y detectar posibles elementos susceptibles de mejora. Sin embargo, sus resultados deben complementarse con el análisis del contexto y de la arquitectura del sistema para obtener conclusiones realmente significativas.
 
 ## Guillermo:
 *(reflexión personal)*
