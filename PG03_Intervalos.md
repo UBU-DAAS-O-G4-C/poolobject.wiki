@@ -27,7 +27,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | ------------------------- | --- | ---- | ---- | -------- |
 | Ricardo Sevilla Soba      | 0-0 | 3-18 | 6-50 | 22-96,25 |
 |     Miguel Ángel Jódar de la Torre             |   0-0       |  1-12         |  1-26         |    9-66        |
-| Guillermo Fernández Golpe| 2-13 | 3-18 | 0-5 | 0-3 | 0-2 | 0-1 | 12-74 |
+| Guillermo Fernández Golpe | 0-4 | 2-11 | 4-38 | 12-74 |
 | Zeldan Javier Campos / xp | 0-0 | 3-11 | 5-19 | 3-8      |
 
 
