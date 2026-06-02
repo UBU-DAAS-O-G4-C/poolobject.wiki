@@ -119,7 +119,7 @@ Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentaci�
 ## Sobre la moda: 
 
 ## Dificultades encontradas: 
-Ricardo tuvo que centrarse en un submódulo (sm-core) por el gran tamaño de Shopizer. Zeldan gestionó un volumen masivo de datos (301k líneas). Miguel Ángel interpretó umbrales en un framework empresarial. .
+Ricardo tuvo que centrarse en un submódulo (sm-core) por el gran tamaño de Shopizer. Zeldan gestionó un volumen masivo de datos (301k líneas). Miguel Ángel interpretó umbrales en un framework empresarial. Guillermo trabajó con un microservicio de tamaño reducido (6780 líneas), lo que facilitó el análisis pero requirió asegurar que la muestra fuese representativa.
 
 ## Propuesta de mejora: 
 
