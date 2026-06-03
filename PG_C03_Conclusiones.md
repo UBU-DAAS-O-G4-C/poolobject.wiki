@@ -114,7 +114,9 @@ Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentaci�
 
 # Reflexiones adicionales sobre estadísticos y experiencia
 
-## Sobre la mediana: 
+## Sobre la mediana:
+
+En futuras ediciones, se recomienda automatizar el cálculo de percentiles (Q1, Q3, mediana) con un script en Python o R para evitar errores manuales y ahorrar tiempo. 
 
 ## Sobre la moda:
 
