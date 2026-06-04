@@ -116,7 +116,7 @@ Identificada en el núcleo de Broadleaf, sugiriendo la necesidad de fragmentaci�
 
 ## Sobre la mediana:
 
-En futuras ediciones, se recomienda automatizar el cálculo de percentiles (Q1, Q3, mediana) con un script en Python o R para evitar errores manuales y ahorrar tiempo. 
+A diferencia de la media aritmética, la mediana no se ve afectada por valores extremos. En nuestro estudio, proyectos como Enonic XP (301k líneas) desplazarían la media hacia arriba, mientras que la mediana, junto con Q1 y Q3, ofrece una visión más estable de la tendencia central y la dispersión.
 
 ## Sobre la moda:
 
@@ -132,6 +132,7 @@ Sin embargo, la moda resulta menos útil en métricas de tamaño como **TLLOC**,
 Ricardo tuvo que centrarse en un submódulo (sm-core) por el gran tamaño de Shopizer. Zeldan gestionó un volumen masivo de datos (301k líneas). Miguel Ángel interpretó umbrales en un framework empresarial. Guillermo trabajó con un microservicio de tamaño reducido (6780 líneas), lo que facilitó el análisis pero requirió asegurar que la muestra fuese representativa.
 
 ## Propuesta de mejora: 
+En futuras ediciones, se recomienda automatizar el cálculo de percentiles (Q1, Q3, mediana) con un script en Python o R para evitar errores manuales y ahorrar tiempo.
 
 # Reflexiones personales por autor
 
