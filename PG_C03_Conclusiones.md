@@ -154,7 +154,25 @@ DIT: 0-3 → herencia poco profunda, priorizando composición.
 La principal dificultad fue seleccionar un módulo representativo para que el análisis fuese viable. Aprendí que los umbrales no son absolutos y dependen del dominio y tamaño del proyecto.
 
 ## Miguel Ángel Jódar de la Torre (Broadleaf):
-*(reflexión personal)*
+
+Analizar un ecosistema tan robusto como Broadleaf Framework supuso el reto de enfrentarse a un software de corte puramente empresarial, caracterizado por una altísima densidad funcional. Gestionar un volumen de código de esta envergadura me demostró de forma práctica que, en el escenario laboral real, es materialmente imposible auditar la calidad del diseño o detectar flaquezas estructurales sin el soporte de herramientas automatizadas como SourceMeter, que nos permitan procesar cientos de métricas de manera simultánea.
+
+Mis intervalos más relevantes:
+
+WMC (complejidad de clase): Fijamos el umbral crítico en un Q 
+3
+​
+ =15. Esto me sirvió para aislar de forma quirúrgica componentes críticos de la lógica de negocio, como OrderServiceImpl, que al superar este límite se consolidan como entidades anómalas.
+
+TLLOC de paquete (65.75 - 672): Mis mediciones reflejan los paquetes más extensos de todo el grupo de prácticas. Este gigantismo estructural me permitió identificar picos de más de 672 líneas en el núcleo del framework, evidenciando zonas que necesitan fragmentación urgente para no comprometer su mantenibilidad.
+
+CBO (acoplamiento: 0-4) y LCOM5 (cohesión: 0-3): A pesar de la escala masiva del proyecto, los resultados demuestran un excelente trabajo de arquitectura: las interacciones entre objetos están muy controladas y las clases retienen una alta cohesión interna.
+
+DIT (herencia: 0-1) y McCC (complejidad de método: 1-1): Confirmé que el framework apuesta firmemente por un diseño limpio en el nivel atómico, priorizando la composición sobre la herencia profunda y manteniendo métodos lineales, cortos (3-7 líneas) y fáciles de testear.
+
+Dificultades y aprendizaje:
+
+El mayor desafío fue aprender a interpretar la enorme dispersión en las métricas de tamaño (como saltar de 2 a 36 métodos por paquete) sin asumir directamente que el código era defectuoso, sino entendiendo que responde a las necesidades de un framework comercial. Comprendí que los umbrales no son dogmas universales; de hecho, la decisión de aplicar la media ponderada por NCLOC fue el gran acierto de la práctica, ya que evitó que el gran tamaño de Broadleaf distorsionara los umbrales de los proyectos más acotados de mis compañeros.
 
 ## Zeldan Javier Campos (Enonic XP):
 
