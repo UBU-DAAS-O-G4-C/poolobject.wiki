@@ -137,7 +137,6 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    Long Method | Método | `ubu.gii.dass.c01.Client.main(String[] arg)` | líneas 9-32 [URL GitHub](https://github.com/zcc1001/poolobject/blob/main/src/main/java/ubu/gii/dass/c01/Client.java) | NLOC relativamente alto respecto al resto del proyecto, VG revisada como apoyo | Entidad identificada mediante herramienta software y apoyada en métricas de tamaño y complejidad. El método concentra en una sola unidad la secuencia principal del programa, incluyendo obtención del pool, adquisición de objetos, registro de uso y liberación, por lo que se valida como candidato a Long Method tras inspección manual.
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
