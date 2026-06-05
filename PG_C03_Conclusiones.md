@@ -58,7 +58,7 @@ Ricardo muestra clases más densas (**6-50**) frente a Miguel Ángel (**1-26**),
 
 ### TLLOC
 
-Los proyectos con mayor volumen de código (Broadleaf y Ricardo) presentan los valores más altos, correlacionándose directamente con la escala del software analizado.
+Los proyectos con mayor volumen de código son Enonic XP y Broadleaf Framework, con 301.221 y 169.399 líneas de código respectivamente. Estos valores reflejan la gran escala de ambos sistemas y explican que presenten métricas de tamaño superiores a las observadas en proyectos más reducidos como Shopizer (21.209 líneas) o Ecommerce Microservice Backend App (6.780 líneas). En general, se observa una correlación directa entre el volumen de código analizado y los valores obtenidos en las métricas relacionadas con el tamaño estructural del software.
 
 ## Métricas de Métodos
 
