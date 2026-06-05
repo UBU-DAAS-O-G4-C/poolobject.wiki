@@ -10,7 +10,7 @@ Estas métricas analizan la estructura y estabilidad de los paquetes a nivel gen
 
 ### NA (Número de Atributos)
 
-Todos los participantes (Ricardo, Miguel Ángel y Zeldan) presentan un intervalo de **0-0**, indicando que no hay atributos definidos a este nivel.
+Todos los participantes (Ricardo, Miguel Ángel, Zeldan y Guillermo) presentan un intervalo de (**0-0**). Este resultado indica que, a nivel de paquete, no se han identificado atributos asociados, por lo que la métrica permanece constante en todos los proyectos analizados.
 
 ### NCL (Número de Clases)
 
