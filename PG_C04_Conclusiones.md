@@ -1,9 +1,47 @@
 ## Conclusiones aplicaciones de identificación de defectos del grupo 4
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+En el proyecto JFreeChart se identificaron defectos utilizando **InCode** y **PMD**:
+
+| Herramienta | Defectos detectados |
+|-------------|---------------------|
+| **InCode** | God Class (4), Data Class (2 - falsos positivos), Feature Envy (2), Data Clump (2), Duplicación interna/externa (4), Schizophrenic Class (1) |
+| **PMD** | God Class (4),
+
+### 2. Subjetividad de detección (falsos positivos y revisión manual)
 
 
 
+### 3. Técnicas aplicadas
+- **Detección automatizada:** Uso de InCode para defectos estructurales (God Class, Feature Envy, Data Clump).
+- **Detección complementaria:** Uso de PMD para defectos locales y de buenas prácticas (complejidad condicional, parámetros excesivos, imports excesivos, código muerto).
+- **Revisión manual:** Para validar o descartar falsos positivos, especialmente en Data Class y God Class.
+
+### 4. Instrumentación (herramientas utilizadas)
+
+| Herramienta | Uso principal | Limitaciones |
+|-------------|---------------|--------------|
+| **InCode** | God Class, Feature Envy, Data Clump, Schizophrenic Class, Duplicación | Falsos positivos en Data Class (problema con `this.`); versión de evaluación limitada |
+| **PMD** | Conditional Complexity, Speculative Generality, Excessive Parameter List, Empty Catch Block, Excessive Imports | Produce muchos avisos de baja relevancia; requiere filtrado manual |
+
+
+
+### 5. Fortalezas y debilidades de las herramientas utilizadas
+
+**InCode:**
+
+| Fortalezas | Debilidades |
+|------------|-------------|
+| Detecta bien defectos estructurales (God Class, Feature Envy, Data Clump, Schizophrenic Class) | Falsos positivos en Data Class (interpreta `this.atributo` como datos externos) |
+| Interfaz visual clara (árbol de defectos, severidad, Cumulative Severity) | Versión de evaluación limitada (no permite analizar proyectos completos) |
+| Permite navegar directamente al código problemático | No es configurable (reglas fijas) |
+
+**PMD:**
+
+| Fortalezas | Debilidades |
+|------------|-------------|
+| Gran cantidad de reglas predefinidas (calidad, mantenibilidad, complejidad, estilo) | Produce muchos avisos (más de 500 en JFreeChart) |
+| Altamente configurable (se pueden activar/desactivar reglas) | Muchos avisos son de baja relevancia o falsos positivos |
+| Se integra fácilmente en IDEs (Eclipse, IntelliJ) | Requiere filtrado manual para identificar defectos relevantes |
 
 ## Conclusión de general convergencia
 
