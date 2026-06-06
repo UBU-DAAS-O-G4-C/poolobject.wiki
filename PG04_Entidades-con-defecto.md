@@ -42,6 +42,10 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| NLOC alto, VG alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java)| NLOC alto, NOM alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java)| NLOC alto, LCOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.JFreeChart | líneas 120-160 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java#L120-L160) | WMC=162, ATFD=72, TCC=10.8% | PMD: posible God Class por alta complejidad y acoplamiento |
+| God Class | Clase | org.jfree.chart.StandardChartTheme | líneas 90-110 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java#L90-L110) | WMC=201, ATFD=116, TCC=13.8% | PMD: posible God Class por exceso de métodos y atributos |
+| God Class | Clase | org.jfree.chart.plot.CategoryPlot | líneas 110-130 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/CategoryPlot.java#L110-L130) | WMC=586, ATFD=156, TCC=3.3% | PMD: God Class con complejidad extremadamente alta |
+| God Class | Clase | org.jfree.chart.plot.XYPlot | líneas 100-120 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/XYPlot.java#L100-L120) | WMC=681, ATFD=195, TCC=3.3% | PMD: la clase más compleja del proyecto |
 |            |           |             |          |                         |                    |
 
 					
