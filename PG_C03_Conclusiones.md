@@ -183,7 +183,7 @@ A partir de los resultados obtenidos, he observado que la mayoría de las clases
 
 Considero que las métricas software constituyen una herramienta útil para apoyar la evaluación de la calidad del código y detectar posibles elementos susceptibles de mejora. Sin embargo, sus resultados deben complementarse con el análisis del contexto y de la arquitectura del sistema para obtener conclusiones realmente significativas.
 
-### Guillermo Fernández Golpe — Ecommerce Microservice Backend App
+## Guillermo Fernández Golpe — Ecommerce Microservice Backend App
 
 Para la realización de esta práctica he seleccionado el proyecto **Ecommerce Microservice Backend App**, un backend de comercio electrónico desarrollado en Java con Spring Boot y organizado mediante una arquitectura de microservicios. El proyecto encaja con la temática general del grupo, ya que también pertenece al ámbito del comercio electrónico, al igual que otros sistemas analizados como Shopizer o Broadleaf.
 
