@@ -13,7 +13,7 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Alta dependencia | Paquete | org.jfree.chart | Múltiples clases | Exceso de imports (Ej: `JFreeChart` con 57, `ChartFactory` con 33) | Detectado por PMD (`ExcessiveImports`) indicando alto nivel de acoplamiento del paquete principal |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -46,6 +46,7 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.StandardChartTheme | líneas 90-110 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java#L90-L110) | WMC=201, ATFD=116, TCC=13.8% | PMD: posible God Class por exceso de métodos y atributos |
 | God Class | Clase | org.jfree.chart.plot.CategoryPlot | líneas 110-130 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/CategoryPlot.java#L110-L130) | WMC=586, ATFD=156, TCC=3.3% | PMD: God Class con complejidad extremadamente alta |
 | God Class | Clase | org.jfree.chart.plot.XYPlot | líneas 100-120 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/XYPlot.java#L100-L120) | WMC=681, ATFD=195, TCC=3.3% | PMD: la clase más compleja del proyecto |
+| God Class / Alta Complejidad  | Clase | org.jfree.chart.ChartFactory  | Línea 85 |                         |                    |
 |            |           |             |          |                         |                    |
 
 					
