@@ -93,11 +93,11 @@ C6: Otras consultas aplicadas para la detección.
 |            |           |             |          |                         |                    |
 
 
+### Defectos dentro de clases - Calidad/Mantenibilidad
+
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
-Defectos dentro de clases - Calidad/Mantenibilidad (nueva subsección o dentro de "Lógica condicional")
-
-| Empty Catch Block | Clase | org.jfree.chart.ChartUtils | Línea 88 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java) | Código vacío | PMD: "Avoid empty catch blocks" |
+| Empty Catch Block | Clase | org.jfree.chart.ChartUtils | Línea 88. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java | Código vacío | PMD: "Avoid empty catch blocks" |
 
 
 
