@@ -49,7 +49,11 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.StandardChartTheme | líneas 90-110 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java#L90-L110) | WMC=201, ATFD=116, TCC=13.8% | PMD: posible God Class por exceso de métodos y atributos |
 | God Class | Clase | org.jfree.chart.plot.CategoryPlot | líneas 110-130 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/CategoryPlot.java#L110-L130) | WMC=586, ATFD=156, TCC=3.3% | PMD: God Class con complejidad extremadamente alta |
 | God Class | Clase | org.jfree.chart.plot.XYPlot | líneas 100-120 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/plot/XYPlot.java#L100-L120) | WMC=681, ATFD=195, TCC=3.3% | PMD: la clase más compleja del proyecto |
-| God Class / Alta Complejidad  | Clase | org.jfree.chart.ChartFactory  | Línea 85 |                         |                    |
+| God Class / Alta Complejidad | Clase | org.jfree.chart.ChartFactory | Línea 85 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | WMC=137, Public Count=50 | PMD: ExcessivePublicCount y Cyclomatic Complexity de 137 |
+| God Class | Clase | org.jfree.chart.axis.Axis | Línea 90 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/Axis.java) | WMC=164, ATFD=125, TCC=5.1% | PMD: Demasiados métodos y variables de instancia |
+| God Class | Clase | org.jfree.chart.axis.CategoryAxis | Línea 79 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/CategoryAxis.java) | WMC=146, ATFD=91, TCC=6.5% | PMD: Complejidad alta y múltiples responsabilidades |
+| God Class | Clase | org.jfree.chart.axis.DateAxis | Línea 91 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | WMC=161, ATFD=122, TCC=8.1% | PMD: Posible God Class por exceso de lógica |
+| God Class | Clase | org.jfree.chart.axis.LogarithmicAxis | Línea 57 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | WMC=151, ATFD=27, TCC=16.2% | PMD: Demasiadas responsabilidades acumuladas |
 |            |           |             |          |                         |                    |
 
 					
