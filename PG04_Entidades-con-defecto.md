@@ -146,6 +146,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| Obsolete Date/Time API | Clase | org.jfree.chart.axis.DateAxis | Línea 104 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | N/A | PMD: El uso de APIs antiguas (`java.util.Date`) es inseguro. Deben reemplazarse con `java.time` |
+| Obsolete Date/Time API | Clase | org.jfree.chart.axis.DateTickUnit | Líneas 172-233 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateTickUnit.java) | N/A | PMD: Sustituir `java.util.Date` y `java.util.Calendar` por `java.time` |
+| Clone Method Rules | Clase | org.jfree.chart.ChartRenderingInfo | Línea 215 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartRenderingInfo.java) | N/A | PMD: `CloneMethodReturnTypeMustMatchClassName`. Rompe contratos esperados |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
