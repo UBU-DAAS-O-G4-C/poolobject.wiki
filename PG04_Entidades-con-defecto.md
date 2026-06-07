@@ -75,6 +75,13 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| Deeply Nested If | Clase | org.jfree.chart.axis.LogarithmicAxis | Líneas 484, 510, 542 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | Nivel de anidamiento | PMD: Sentencias "If" muy profundas que dificultan la mantenibilidad |
+| Deeply Nested If | Clase | org.jfree.chart.axis.CyclicNumberAxis | Línea 606 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/CyclicNumberAxis.java) | Nivel de anidamiento | PMD: Sentencias de condición altamente anidadas |
+| Deeply Nested If | Clase | org.jfree.chart.axis.DateAxis | Líneas 1507, 1622 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | Nivel de anidamiento | PMD: `AvoidDeeplyNestedIfStmts` |
+| Deeply Nested If | Clase | org.jfree.chart.axis.ExtendedCategoryAxis | Línea 173 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/ExtendedCategoryAxis.java) | Nivel de anidamiento | PMD: Alta profundidad de if anidados |
+| Magic Numbers in If | Clase | org.jfree.chart.JFreeChart | Líneas 1200, 1204 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | Literal | PMD: Uso del literal numérico "0.0" dentro de los if |
+| Simplify Boolean Return | Método | org.jfree.chart.annotations.XYBoxAnnotation | Línea 307 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/XYBoxAnnotation.java) | N/A | PMD: Bloques if-else que pueden simplificarse a retornos directos |
+
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
