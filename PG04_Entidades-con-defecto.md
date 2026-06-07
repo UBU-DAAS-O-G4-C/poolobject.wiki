@@ -133,6 +133,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| Loose Coupling Violation | Clase | org.jfree.chart.JFreeChart | Líneas 169, 389, 402 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | N/A | PMD: Evitar utilizar implementaciones concretas como `RenderingHints`. Se deben usar interfaces |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
