@@ -162,6 +162,11 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| NPath Complexity | Método | org.jfree.chart.axis.LogarithmicAxis.autoAdjustRange | Línea 450 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | NPath = 20483, VG = 27 | PMD: La complejidad de caminos excede masivamente el umbral de 200 |
+| NPath Complexity | Método | org.jfree.chart.JFreeChart.draw | Línea 1023 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | NPath = 19200, VG = 20 | PMD: Método con inmensa cantidad de caminos de bifurcación lógicos |
+| Cognitive Complexity | Método | org.jfree.chart.axis.CyclicNumberAxis.refreshVerticalTicks | Línea 550 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/CyclicNumberAxis.java) | CogC = 86, VG = 33 | PMD: Complejidad cognitiva excesiva (Umbral 15) |
+| Cognitive Complexity | Método | org.jfree.chart.axis.LogarithmicAxis.refreshTicksVertical | Línea 827 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | CogC = 142, VG = 32 | PMD: Requiere refactorización (Extract Method) con urgencia |
+| Cyclomatic Complexity | Método | org.jfree.chart.axis.DateAxis.previousStandardDate | Línea 777 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | VG = 26, CogC = 74 | PMD: Exceso de estructuras de control (if, switch, for) concentradas |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
