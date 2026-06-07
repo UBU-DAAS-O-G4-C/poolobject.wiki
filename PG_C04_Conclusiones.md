@@ -5,10 +5,10 @@ En el proyecto JFreeChart se identificaron defectos utilizando **InCode** y **PM
 | Herramienta | Defectos detectados |
 |-------------|---------------------|
 | **InCode** | God Class (4), Data Class (2 - falsos positivos), Feature Envy (2), Data Clump (2), Duplicación interna/externa (4), Schizophrenic Class (1) |
-| **PMD** | God Class (4),
+| **PMD** | God Class, Data Class, NPath Complexity, Cognitive Complexity, Cyclomatic Complexity, Deeply Nested If, Magic Numbers, Simplify Boolean Return, Excessive Parameter List, High Coupling, Law of Demeter, Loose Coupling Violation, Constructor Calls Overridable Method, Obsolete Date/Time API, Clone Method Rules, Duplicate Literals, Excessive Imports
 
 ### 2. Subjetividad de detección (falsos positivos y revisión manual)
-
+Ambas herramientas requieren validación manual. InCode produjo falsos positivos principalmente en Data Class debido a su tratamiento de referencias mediante `this.atributo`, mientras que PMD genera una gran cantidad de avisos que no siempre representan defectos reales. La inspección manual permitió confirmar o descartar estos resultados y seleccionar únicamente las anomalías relevantes.
 
 
 ### 3. Técnicas aplicadas
@@ -21,7 +21,7 @@ En el proyecto JFreeChart se identificaron defectos utilizando **InCode** y **PM
 | Herramienta | Uso principal | Limitaciones |
 |-------------|---------------|--------------|
 | **InCode** | God Class, Feature Envy, Data Clump, Schizophrenic Class, Duplicación | Falsos positivos en Data Class (problema con `this.`); versión de evaluación limitada |
-| **PMD** | Conditional Complexity, Speculative Generality, Excessive Parameter List, Empty Catch Block, Excessive Imports | Produce muchos avisos de baja relevancia; requiere filtrado manual |
+| **PMD** | Conditional Complexity, NPath Complexity, Cognitive Complexity, Cyclomatic Complexity, Excessive Parameter List, High Coupling, Law of Demeter, Duplicate Literals, Obsolete Date/Time API, Excessive Imports. | Produce muchos avisos de baja relevancia; requiere filtrado manual |
 
 
 
@@ -42,10 +42,11 @@ En el proyecto JFreeChart se identificaron defectos utilizando **InCode** y **PM
 | Gran cantidad de reglas predefinidas (calidad, mantenibilidad, complejidad, estilo) | Produce muchos avisos (más de 500 en JFreeChart) |
 | Altamente configurable (se pueden activar/desactivar reglas) | Muchos avisos son de baja relevancia o falsos positivos |
 | Se integra fácilmente en IDEs (Eclipse, IntelliJ) | Requiere filtrado manual para identificar defectos relevantes |
+|Permite cuantificar complejidad mediante métricas objetivas| No detecta correctamente algunos problemas de diseño arquitectónico
 
 ## Conclusión de general convergencia
 
-Analizar los datos en común 
+Existe una clara complementariedad entre InCode y PMD. InCode resulta más eficaz para detectar defectos de diseño orientado a objetos (God Class, Feature Envy, Data Clump o Schizophrenic Class), mientras que PMD destaca en la identificación de problemas locales de código, complejidad y violaciones de buenas prácticas. Ambos generan falsos positivos, por lo que la revisión manual es necesaria para obtener resultados fiables. La combinación de ambas herramientas proporciona una cobertura más completa del análisis de calidad del software.
 
 
 Respecto a la herramienta PMD, ¿qué fortalezas y debilidades identificas en su funcionalidad relacionada con la detección de defectos de código?
