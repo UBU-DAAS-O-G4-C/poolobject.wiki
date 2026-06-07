@@ -13,7 +13,8 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Alta dependencia | Paquete | org.jfree.chart | Múltiples clases | Exceso de imports (Ej: `JFreeChart` con 57, `ChartFactory` con 33) | Detectado por PMD (`ExcessiveImports`) indicando alto nivel de acoplamiento del paquete principal |
+| Alta dependencia | Paquete | org.jfree.chart | Múltiples clases https://github.com/(https://github.com/jfree/jfreechart/tree/master/src/main/java/org/jfree/chart) | Exceso de imports (Ej: `JFreeChart` con 57, `ChartFactory` con 33) | Detectado por PMD (`ExcessiveImports`) indicando alto nivel de acoplamiento del paquete principal |
+
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
