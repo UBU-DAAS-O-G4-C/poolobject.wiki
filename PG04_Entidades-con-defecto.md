@@ -14,7 +14,6 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Alta dependencia | Paquete | org.jfree.chart | Múltiples clases [URL Github](https://github.com/jfree/jfreechart/tree/master/src/main/java/org/jfree/chart) | Exceso de imports (Ej: `JFreeChart` con 57, `ChartFactory` con 33) | Detectado por PMD (`ExcessiveImports`) indicando alto nivel de acoplamiento del paquete principal |
-
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -30,9 +29,9 @@ C6: Otras consultas aplicadas para la detección.
 |----|----|----|----|----|----|
 | Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/GradientXYBarPainter.java) | NOA alto, baja lógica propia | Detectado con InCode; clase centrada principalmente en datos y comportamiento simple |
 | Data Class | Clase | org.jfree.chart.renderer.category.GradientBarPainter | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GradientBarPainter.java) | NOA alto, baja complejidad funcional | Detectado con InCode; predominan atributos y comportamiento poco complejo |
-| Data Class | Clase | org.jfree.chart.annotations.CategoryPointerAnnotation | Línea 80 | WOC=20.0%, NOPA=5, NOAM=16, WMC=35 | PMD: Se sospecha que es una Data Class con getters/setters y comportamiento funcional pobre |
-| Data Class | Clase | org.jfree.chart.axis.AxisCollection | Línea 49 | WOC=20.0%, NOPA=0, NOAM=4, WMC=10 | PMD: Se sospecha que es una Data Class |
-| Data Class | Clase | org.jfree.chart.annotations.TextAnnotation | Línea 60 | WOC=14.286%, NOPA=5, NOAM=12, WMC=25 | PMD: Comportamiento principalmente limitado a almacenar y proveer atributos |
+| Data Class | Clase | org.jfree.chart.annotations.CategoryPointerAnnotation | Línea 80 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/CategoryPointerAnnotation.java) | WOC=20.0%, NOPA=5, NOAM=16, WMC=35 | PMD: Se sospecha que es una Data Class con getters/setters y comportamiento funcional pobre |
+| Data Class | Clase | org.jfree.chart.axis.AxisCollection | Línea 49 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/AxisCollection.java) | WOC=20.0%, NOPA=0, NOAM=4, WMC=10 | PMD: Se sospecha que es una Data Class |
+| Data Class | Clase | org.jfree.chart.annotations.TextAnnotation | Línea 60 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/TextAnnotation.java) | WOC=14.286%, NOPA=5, NOAM=12, WMC=25 | PMD: Comportamiento principalmente limitado a almacenar y proveer atributos |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
