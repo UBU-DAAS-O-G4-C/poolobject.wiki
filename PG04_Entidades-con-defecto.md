@@ -54,6 +54,8 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.axis.CategoryAxis | Línea 79 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/CategoryAxis.java) | WMC=146, ATFD=91, TCC=6.5% | PMD: Complejidad alta y múltiples responsabilidades |
 | God Class | Clase | org.jfree.chart.axis.DateAxis | Línea 91 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | WMC=161, ATFD=122, TCC=8.1% | PMD: Posible God Class por exceso de lógica |
 | God Class | Clase | org.jfree.chart.axis.LogarithmicAxis | Línea 57 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | WMC=151, ATFD=27, TCC=16.2% | PMD: Demasiadas responsabilidades acumuladas |
+| High Coupling (CBO) | Clase | org.jfree.chart.ChartFactory | Línea 85 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | CBO = 59 (umbral 20) | PMD: "A value of 59 may denote a high amount of coupling" |
+| High Coupling (CBO) | Clase | org.jfree.chart.JFreeChart | Línea 129 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | CBO = 41 (umbral 20) | PMD: "A value of 41 may denote a high amount of coupling" |
 |            |           |             |          |                         |                    |
 
 					
@@ -81,12 +83,22 @@ C6: Otras consultas aplicadas para la detección.
 | Deeply Nested If | Clase | org.jfree.chart.axis.ExtendedCategoryAxis | Línea 173 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/ExtendedCategoryAxis.java) | Nivel de anidamiento | PMD: Alta profundidad de if anidados |
 | Magic Numbers in If | Clase | org.jfree.chart.JFreeChart | Líneas 1200, 1204 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | Literal | PMD: Uso del literal numérico "0.0" dentro de los if |
 | Simplify Boolean Return | Método | org.jfree.chart.annotations.XYBoxAnnotation | Línea 307 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/XYBoxAnnotation.java) | N/A | PMD: Bloques if-else que pueden simplificarse a retornos directos |
+| Duplicate Literals | Clase | org.jfree.chart.ChartFactory | Línea 310 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | String "red" aparece 4 veces | PMD: "The String literal 'red' appears 4 times in this file" |
+| Duplicate Literals | Clase | org.jfree.chart.StandardChartTheme | Línea 443 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java) | String "paint" aparece 20 veces | PMD: "The String literal 'paint' appears 20 times in this file" |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
+
+
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+Defectos dentro de clases - Calidad/Mantenibilidad (nueva subsección o dentro de "Lógica condicional")
+
+| Empty Catch Block | Clase | org.jfree.chart.ChartUtils | Línea 88 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java) | Código vacío | PMD: "Avoid empty catch blocks" |
+
 
 
 **Defectos entre clases - Datos**
@@ -123,6 +135,7 @@ C6: Otras consultas aplicadas para la detección.
 | Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | líneas 120-250 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| CBO alto, uso intensivo de datos externos | Detectado con InCode |
 | Feature Envy | Método | org.jfree.chart.renderer.xy.ClusteredXYBarRenderer.drawItem | líneas 150-280 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/ClusteredXYBarRenderer.java)| CBO alto, acceso frecuente a datos de otras clases | Detectado con InCode |
 |   Schizophrenic Class         |      Clase     |      org.jfree.chart.axis.NumberAxis       |  Líneas 1 - 855 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/NumberAxis.java)      |TCC (Tight Class Cohesion) < 0.2: Cohesión extremadamente baja. WMC (Weighted Method Count) > 100: Elevada complejidad acumulada. ATFD (Access to Foreign Data) = Alto: Manipula datos de Plot, Range, AxisState, etc. | inCode confirma que la interfaz pública es excesiva y fragmentada. La clase sufre una crisis de identidad al gestionar simultáneamente: 1) Cálculo de rangos, 2) Formateo de etiquetas, 3) Lógica de renderizado de marcas (ticks) y 4) Notificación de eventos. Viola el Principio de Responsabilidad Única (SRP).          |
+| Law of Demeter | Clase | org.jfree.chart.ChartFactory | Línea 598 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | Acceso a campo HORIZONTAL | PMD: "Access to field HORIZONTAL on foreign value" |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -149,6 +162,7 @@ C6: Otras consultas aplicadas para la detección.
 | Obsolete Date/Time API | Clase | org.jfree.chart.axis.DateAxis | Línea 104 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | N/A | PMD: El uso de APIs antiguas (`java.util.Date`) es inseguro. Deben reemplazarse con `java.time` |
 | Obsolete Date/Time API | Clase | org.jfree.chart.axis.DateTickUnit | Líneas 172-233 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateTickUnit.java) | N/A | PMD: Sustituir `java.util.Date` y `java.util.Calendar` por `java.time` |
 | Clone Method Rules | Clase | org.jfree.chart.ChartRenderingInfo | Línea 215 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartRenderingInfo.java) | N/A | PMD: `CloneMethodReturnTypeMustMatchClassName`. Rompe contratos esperados |
+| Missing SerialVersionUID | Clase | org.jfree.chart.StandardChartTheme | Línea 100 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java) | Serializable sin UID | PMD: "Classes implementing Serializable should set a serialVersionUID" |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -156,6 +170,18 @@ C6: Otras consultas aplicadas para la detección.
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
+### Defectos añadidos - PMD y revisión manual
+
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+| High Coupling (CBO) | Clase | org.jfree.chart.ChartFactory | Línea 85. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java | CBO = 59, superior al umbral 20 | PMD: "A value of 59 may denote a high amount of coupling" |
+| High Coupling (CBO) | Clase | org.jfree.chart.JFreeChart | Línea 129. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java | CBO = 41, superior al umbral 20 | PMD: "A value of 41 may denote a high amount of coupling" |
+| Large Class | Clase | org.jfree.chart.ChartFactory | Clase completa. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java | NLOC elevado y número alto de métodos de creación de gráficos | Revisión manual + métricas de tamaño de clase |
+| Duplicate Literals | Clase | org.jfree.chart.ChartFactory | Línea 310. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java | El literal "red" aparece 4 veces | PMD: "The String literal 'red' appears 4 times in this file" |
+| Duplicate Literals | Clase | org.jfree.chart.StandardChartTheme | Línea 443. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java | El literal "paint" aparece 20 veces | PMD: "The String literal 'paint' appears 20 times in this file" |
+| Empty Catch Block | Clase | org.jfree.chart.ChartUtils | Línea 88. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java | Bloque catch vacío | PMD: "Avoid empty catch blocks" |
+| Missing SerialVersionUID | Clase | org.jfree.chart.StandardChartTheme | Línea 100. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java | Clase Serializable sin serialVersionUID declarado | PMD: "Classes implementing Serializable should set a serialVersionUID" |
+| Law of Demeter | Clase | org.jfree.chart.ChartFactory | Línea 598. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java | Acceso a campo de una entidad externa | PMD: "Access to field HORIZONTAL on foreign value" |
 
 
 ### Métodos con defectos
