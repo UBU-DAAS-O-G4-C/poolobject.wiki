@@ -81,7 +81,6 @@ C6: Otras consultas aplicadas para la detección.
 | Deeply Nested If | Clase | org.jfree.chart.axis.ExtendedCategoryAxis | Línea 173 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/ExtendedCategoryAxis.java) | Nivel de anidamiento | PMD: Alta profundidad de if anidados |
 | Magic Numbers in If | Clase | org.jfree.chart.JFreeChart | Líneas 1200, 1204 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/JFreeChart.java) | Literal | PMD: Uso del literal numérico "0.0" dentro de los if |
 | Simplify Boolean Return | Método | org.jfree.chart.annotations.XYBoxAnnotation | Línea 307 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/XYBoxAnnotation.java) | N/A | PMD: Bloques if-else que pueden simplificarse a retornos directos |
-
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -106,6 +105,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| Constructor Calls Overridable Method | Método | org.jfree.chart.axis.LogarithmicAxis.setupNumberFmtObj | Línea 100 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/LogarithmicAxis.java) | N/A | PMD: Llamar a métodos sobreescribibles desde constructores puede causar problemas |
+| Constructor Calls Overridable Method | Método | org.jfree.chart.axis.DateAxis.setRange | Línea 280 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/DateAxis.java) | N/A | PMD: El objeto llama en su creación a métodos que pueden ser sobrescritos |
+| Constructor Calls Overridable Method | Método | org.jfree.chart.axis.CyclicNumberAxis.setFixedAutoRange | Línea 185 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/CyclicNumberAxis.java) | N/A | PMD: Problema clásico de fragilidad estructural con superclases |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
