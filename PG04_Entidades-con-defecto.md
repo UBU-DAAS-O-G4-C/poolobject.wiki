@@ -85,8 +85,8 @@ C6: Otras consultas aplicadas para la detección.
 | Simplify Boolean Return | Método | org.jfree.chart.annotations.XYBoxAnnotation | Línea 307 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/annotations/XYBoxAnnotation.java) | N/A | PMD: Bloques if-else que pueden simplificarse a retornos directos |
 | Duplicate Literals | Clase | org.jfree.chart.ChartFactory | Línea 310 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | String "red" aparece 4 veces | PMD: "The String literal 'red' appears 4 times in this file" |
 | Duplicate Literals | Clase | org.jfree.chart.StandardChartTheme | Línea 443 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/StandardChartTheme.java) | String "paint" aparece 20 veces | PMD: "The String literal 'paint' appears 20 times in this file" |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Conditional Complexity | Método | org.jfree.chart.ChartFactory.createPieChart(...) | Línea 358 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | Complejidad ciclomática = 19, NPath = 3760 | PMD CyclomaticComplexity, NPathComplexity |
+| Conditional Complexity | Método | org.jfree.chart.ChartFactory.createPieChart(...) | Línea 311 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartFactory.java) | Expresión ternaria compleja | PMD ConfusingTernary |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -98,6 +98,7 @@ C6: Otras consultas aplicadas para la detección.
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
 | Empty Catch Block | Clase | org.jfree.chart.ChartUtils | Línea 88. https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java | Código vacío | PMD: "Avoid empty catch blocks" |
+| Speculative Generality | Clase | org.jfree.chart.ChartFactory | Línea 85 https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/ChartUtils.java | Clase abstracta sin métodos abstractos | PMD AbstractClassWithoutAbstractMethod |
 
 
 
